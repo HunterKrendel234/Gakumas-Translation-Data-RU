@@ -637,6 +637,15 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha_button-01080-wednesday-001",
+      "order": 1,
+      "name": "Использовать билет Gakumas Wednesday",
+      "description": "Использовать билет",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_button-640-fes",
       "order": 1,
       "name": "Гача на 5 попыток",

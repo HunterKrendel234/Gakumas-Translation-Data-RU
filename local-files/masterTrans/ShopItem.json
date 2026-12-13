@@ -262,6 +262,10 @@
       "name": "Собачьи ушки (Умэ Ханами)"
     },
     {
+      "id": "shop_costume_costume_head_hume-hair-0009",
+      "name": "Большой бант (Умэ Ханами)"
+    },
+    {
       "id": "shop_costume_costume_head_jsna-hair-0001",
       "name": "Заколка «Гортензия» (Сэна Дзюо)"
     },
@@ -308,6 +312,10 @@
     {
       "id": "shop_costume_costume_head_kcna-hair-0008",
       "name": "Собачьи ушки (Тина Курамото)"
+    },
+    {
+      "id": "shop_costume_costume_head_kcna-hair-0009",
+      "name": "Большой бант (Тина Курамото)"
     },
     {
       "id": "shop_costume_costume_head_kllj-hair-0001",
@@ -368,6 +376,10 @@
     {
       "id": "shop_costume_costume_head_shro-hair-0008",
       "name": "Собачьи ушки (Хиро Синосава)"
+    },
+    {
+      "id": "shop_costume_costume_head_shro-hair-0009",
+      "name": "Большой бант (Хиро Синодзава)"
     },
     {
       "id": "shop_costume_costume_head_ssmk-hair-0001",
@@ -1256,6 +1268,10 @@
     {
       "id": "shop_pass_item-0031",
       "name": "Премиум-пропуск миссий, ноябрь 2026 г."
+    },
+    {
+      "id": "shop_pass_item-0032",
+      "name": "Премиальный пропуск миссий декабрь 2026"
     }
   ]
 }

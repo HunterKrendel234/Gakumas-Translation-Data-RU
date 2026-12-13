@@ -1402,6 +1402,10 @@
       "name": "Получите звезду на 【Дороге Айдола】"
     },
     {
+      "id": "hidden_mission-tower_hkne-clear_star_40",
+      "name": "Получите звезду на 【Дороге Айдола】"
+    },
+    {
       "id": "hidden_mission-tower_hmsz-clear_star_40",
       "name": "Получите звезду на 【Дороге Айдола】"
     },
@@ -6902,6 +6906,38 @@
       "name": "Завершите Продюсирование после получения Карты Навыка \"Enchanting Performance\""
     },
     {
+      "id": "mission-research-event-011-mission_1",
+      "name": "Заходите в игру {threshold} день(дня/дней)!"
+    },
+    {
+      "id": "mission-research-event-011-mission_10",
+      "name": "Завершите Продюсирование, получив Карту Навыка «Strike a Pose» или «Dream-Colored Lipstick»"
+    },
+    {
+      "id": "mission-research-event-011-mission_11",
+      "name": "Завершите Продюсирование, получив Карту Навыка «Image Change»"
+    },
+    {
+      "id": "mission-research-event-011-mission_12",
+      "name": "Завершите SP Уроки {threshold} раз(а)"
+    },
+    {
+      "id": "mission-research-event-011-mission_2",
+      "name": "План: Сдать финальный экзамен {threshold} раз(а) с айдолом типа План Чутьё"
+    },
+    {
+      "id": "mission-research-event-011-mission_3",
+      "name": "Провести консультации {threshold} раз(а) во время продюсирования"
+    },
+    {
+      "id": "mission-research-event-011-mission_8",
+      "name": "Завершить продюсирование после получения карты навыка \"Тебе, сияющей\""
+    },
+    {
+      "id": "mission-research-event-011-mission_9",
+      "name": "Завершите Продюсирование, получив Карту Навыка «Reach Out!»"
+    },
+    {
       "id": "mission-story-character-introduction-001-mission_11",
       "name": "Потратьте {threshold} AP"
     },
@@ -7415,6 +7451,30 @@
     },
     {
       "id": "mission-tour-event-006-mission_7",
+      "name": "Завершите SP Уроки {threshold} раз(а)"
+    },
+    {
+      "id": "mission-unit-event-001-mission_1",
+      "name": "Заходите в игру {threshold} день(дня/дней)!"
+    },
+    {
+      "id": "mission-unit-event-001-mission_2",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
+      "id": "mission-unit-event-001-mission_3",
+      "name": "Достигните общего балла продюсирования {threshold}"
+    },
+    {
+      "id": "mission-unit-event-001-mission_4",
+      "name": "Провести консультации {threshold} раз(а) во время продюсирования"
+    },
+    {
+      "id": "mission-unit-event-001-mission_5",
+      "name": "Используйте P-Напитки {threshold} раз(а)"
+    },
+    {
+      "id": "mission-unit-event-001-mission_6",
       "name": "Завершите SP Уроки {threshold} раз(а)"
     },
     {
@@ -8354,6 +8414,30 @@
       "name": "【Shirube】Повысьте уровень тренировки Мао Аримуры до {threshold}"
     },
     {
+      "id": "achieve-i_card-amao-3-023-01",
+      "name": "【Unbalance】Пройдите Финальный экзамен во время продюсирования Мао Аримуры"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-02",
+      "name": "【Unbalance】Повысьте уровень тренировки Мао Аримуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-03",
+      "name": "【Unbalance】Получите оценку A+ или выше {threshold} раз, продюсируя Мао Аримура"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-04",
+      "name": "【Unbalance】Повысьте уровень тренировки Мао Аримуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-05",
+      "name": "【Unbalance】Повысьте уровень тренировки Мао Аримуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-06",
+      "name": "【Unbalance】Повысьте уровень тренировки Мао Аримуры до {threshold}"
+    },
+    {
       "id": "achieve-i_card-atbm-2-000-01",
       "name": "【Целеустремленность】Пройдите финальный экзамен при продюсировании Цубамэ Амаи"
     },
@@ -8472,6 +8556,30 @@
     {
       "id": "achieve-i_card-atbm-3-018-06",
       "name": "【Kuraiai】Достигните уровня тренировки {threshold} для Цубамэ Амаи"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-01",
+      "name": "【Unbalance】Пройдите Финальный экзамен во время продюсирования Цубамэ Амаи"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-02",
+      "name": "【Unbalance】Повысьте уровень тренировки Цубамэ Амаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-03",
+      "name": "【Unbalance】Получите оценку A+ или выше {threshold} раз, продюсируя Цубамэ Амая"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-04",
+      "name": "【Unbalance】Повысьте уровень тренировки Цубамэ Амаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-05",
+      "name": "【Unbalance】Повысьте уровень тренировки Цубамэ Амаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-06",
+      "name": "【Unbalance】Повысьте уровень тренировки Цубамэ Амаи до {threshold}"
     },
     {
       "id": "achieve-i_card-fktn-2-000-04",
@@ -9192,6 +9300,30 @@
     {
       "id": "achieve-i_card-hrnm-3-018-06",
       "name": "【SUGAR FLAVOR】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-01",
+      "name": "【Shirube】Пройдите Финальный экзамен во время продюсирования Ринами Химесаки"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-02",
+      "name": "【Shirube】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-03",
+      "name": "【Shirube】Получите оценку A+ или выше {threshold} раз, продюсируя Ринами Химесаки"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-04",
+      "name": "【Shirube】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-05",
+      "name": "【Shirube】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-06",
+      "name": "【Shirube】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
     },
     {
       "id": "achieve-i_card-hski-2-000-04",
@@ -11184,6 +11316,30 @@
     {
       "id": "achieve-i_card-ttmr-3-018-06",
       "name": "【Garakuta Road】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-01",
+      "name": "【Shirube】Пройдите Финальный экзамен во время продюсирования Темари Цукимуры"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-02",
+      "name": "【Shirube】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-03",
+      "name": "【Shirube】Получите оценку A+ или выше {threshold} раз, продюсируя Темари Цукимура"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-04",
+      "name": "【Shirube】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-05",
+      "name": "【Shirube】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-06",
+      "name": "【Shirube】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
     },
     {
       "id": "achieve-i_card-ttmr-3-021-01",

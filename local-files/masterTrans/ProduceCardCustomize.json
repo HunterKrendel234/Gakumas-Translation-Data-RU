@@ -1628,6 +1628,18 @@
       "description": "Энергия +"
     },
     {
+      "id": "p_card_custom-wrapper-p_card-01-sup-3_254-a-01",
+      "customizeCount": 1,
+      "overwriteProduceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+      "description": "Использование Карты Навыка +"
+    },
+    {
+      "id": "p_card_custom-wrapper-p_card-01-sup-3_254-b-01",
+      "customizeCount": 1,
+      "overwriteProduceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+      "description": ""
+    },
+    {
       "id": "p_card_custom-wrapper-p_card-02-act-1_070-a-01",
       "customizeCount": 1,
       "overwriteProduceCardGrowEffectType": "ProduceCardGrowEffectType_AggressiveAdd",

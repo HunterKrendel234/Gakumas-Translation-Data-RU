@@ -262,6 +262,11 @@
       "title": "Прирост пар-ров при улучшении ментальных Карт Навыка"
     },
     {
+      "id": "s_card_p_skill_filter-vocaladdition-p_trigger-upgrade_produce_card-produce_card_search_count-p_card_search-trouble-deck_all-0001_0000",
+      "order": 46,
+      "title": "При улучшении Карты Навыка наличие одной или нескольких «карт проблем» повышает бонус к параметрам."
+    },
+    {
       "id": "s_card_p_skill_filter-vocalgrowthrateaddition-p_trigger-produce_start-no_description",
       "order": 2,
       "title": "Бонус параметра +"
