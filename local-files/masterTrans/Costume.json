@@ -211,6 +211,16 @@
       "description": "Получите Мао Аримуру 【Fluorite】(Маленький дьяволенок '26)"
     },
     {
+      "id": "amao-cstm-0184",
+      "name": "Unbalance",
+      "description": "【Unbalance】Получить Мао Аримура"
+    },
+    {
+      "id": "amao-cstm-0185",
+      "name": "Unbalance",
+      "description": "【Unbalance】Получить, достигнув 4-го этапа потенциала (Potential Bloom) для Мао Аримура"
+    },
+    {
       "id": "amao-othr-0002",
       "name": "Купальник для горячих источников",
       "description": "Приобретите купальник для горячих источников (Мао Аримура)"
@@ -384,6 +394,16 @@
       "id": "atbm-cstm-0181",
       "name": "Agitato",
       "description": "Получите 【Rironbusou Shite】Цубамэ Амаю (Маленький дьяволенок '26)"
+    },
+    {
+      "id": "atbm-cstm-0184",
+      "name": "Unbalance",
+      "description": "【Unbalance】Получить Цубамэ Амая"
+    },
+    {
+      "id": "atbm-cstm-0185",
+      "name": "Unbalance",
+      "description": "【Unbalance】Получить, достигнув 4-го этапа потенциала (Potential Bloom) для Цубамэ Амая"
     },
     {
       "id": "atbm-othr-0002",
@@ -636,6 +656,16 @@
       "description": "Купить детский фартук (Канаэ Хиватари)"
     },
     {
+      "id": "hkne-cstm-0072",
+      "name": "Золотое сияние",
+      "description": "Пройдите 10-й этап на Дороге Айдола Канаэ Химаватари"
+    },
+    {
+      "id": "hkne-cstm-0073",
+      "name": "Платиновый блеск",
+      "description": "Пройдите 15-й этап на Дороге Айдола Канаэ Химаватари"
+    },
+    {
       "id": "hkne-cstm-0108",
       "name": "Metamorphose",
       "description": "【Metamorphose】Получить Канаэ Хиватари"
@@ -644,6 +674,11 @@
       "id": "hkne-cstm-0109",
       "name": "Metamorphose",
       "description": "【Metamorphose】Получить, достигнув 4-го этапа потенциала (Potential Bloom) для Канаэ Хиватари"
+    },
+    {
+      "id": "hkne-cstm-0110",
+      "name": "Иссиня-черное сияние",
+      "description": "Пройдите 25-й этап на Дороге Айдола Канаэ Химаватари"
     },
     {
       "id": "hkne-cstm-0111",
@@ -1069,6 +1104,16 @@
       "id": "hrnm-cstm-0140",
       "name": "GO MY WAY!!",
       "description": "【clumsy trick】Получить: GO MY WAY '26, Ринами Химесаки"
+    },
+    {
+      "id": "hrnm-cstm-0141",
+      "name": "Shirube",
+      "description": "【Shirube】Получить Ринами Химесаки"
+    },
+    {
+      "id": "hrnm-cstm-0142",
+      "name": "Shirube",
+      "description": "【Shirube】Получить, достигнув 4-го этапа потенциала (Potential Bloom) для Ринами Химесаки"
     },
     {
       "id": "hrnm-cstm-0175",
@@ -2914,6 +2959,16 @@
       "id": "ttmr-cstm-0140",
       "name": "GO MY WAY!!",
       "description": "【Luna say maybe】Получить GO MY WAY '26 Темари Цукимура"
+    },
+    {
+      "id": "ttmr-cstm-0141",
+      "name": "Shirube",
+      "description": "【Shirube】Получить Темари Цукимура"
+    },
+    {
+      "id": "ttmr-cstm-0142",
+      "name": "Shirube",
+      "description": "【Shirube】Получить, достигнув 4-го этапа потенциала (Potential Bloom) для Темари Цукимура"
     },
     {
       "id": "ttmr-cstm-0173",

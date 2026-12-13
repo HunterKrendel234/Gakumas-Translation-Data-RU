@@ -56,6 +56,10 @@
     {
       "eventType": "EventType_Trail",
       "name": "Памятный наряд"
+    },
+    {
+      "eventType": "EventType_StoryEventUnitStory",
+      "name": "Мультисценарий"
     }
   ]
 }

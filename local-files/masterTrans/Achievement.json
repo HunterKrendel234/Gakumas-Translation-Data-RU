@@ -276,6 +276,36 @@
       "description": "【Shirube】Повысьте уровень тренировки Мао Аримуры до {threshold}"
     },
     {
+      "id": "achieve-i_card-amao-3-023-01",
+      "name": "Столкновение гордости",
+      "description": "【Unbalance】Пройдите Финальный экзамен во время продюсирования Мао Аримуры"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-02",
+      "name": "Unbalance",
+      "description": "【Unbalance】Повысьте уровень тренировки Мао Аримуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-03",
+      "name": "Именно здесь я хочу сиять",
+      "description": "【Unbalance】Получите оценку A+ или выше {threshold} раз, продюсируя Мао Аримура"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-04",
+      "name": "Unbalance+",
+      "description": "【Unbalance】Повысьте уровень тренировки Мао Аримуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-05",
+      "name": "Unbalance++",
+      "description": "【Unbalance】Повысьте уровень тренировки Мао Аримуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-06",
+      "name": "Unbalance+++",
+      "description": "【Unbalance】Повысьте уровень тренировки Мао Аримуры до {threshold}"
+    },
+    {
       "id": "achieve-i_card-atbm-2-000-01",
       "name": "Вспышка фиолетовой молнии",
       "description": "【Целеустремленность】Пройдите финальный экзамен при продюсировании Цубамэ Амаи"
@@ -424,6 +454,36 @@
       "id": "achieve-i_card-atbm-3-018-06",
       "name": "Kuraiai+++",
       "description": "【Kuraiai】Достигните уровня тренировки {threshold} для Цубамэ Амаи"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-01",
+      "name": "Столкновение План Логика",
+      "description": "【Unbalance】Пройдите Финальный экзамен во время продюсирования Цубамэ Амаи"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-02",
+      "name": "Unbalance",
+      "description": "【Unbalance】Повысьте уровень тренировки Цубамэ Амаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-03",
+      "name": "Мы вдвоем справимся",
+      "description": "【Unbalance】Получите оценку A+ или выше {threshold} раз, продюсируя Цубамэ Амая"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-04",
+      "name": "Unbalance+",
+      "description": "【Unbalance】Повысьте уровень тренировки Цубамэ Амаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-05",
+      "name": "Unbalance++",
+      "description": "【Unbalance】Повысьте уровень тренировки Цубамэ Амаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-06",
+      "name": "Unbalance+++",
+      "description": "【Unbalance】Повысьте уровень тренировки Цубамэ Амаи до {threshold}"
     },
     {
       "id": "achieve-i_card-fktn-2-000-04",
@@ -1324,6 +1384,36 @@
       "id": "achieve-i_card-hrnm-3-018-06",
       "name": "SUGAR FLAVOR +++",
       "description": "【SUGAR FLAVOR】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-01",
+      "name": "Человек, которым я хочу стать",
+      "description": "【Shirube】Пройдите Финальный экзамен во время продюсирования Ринами Химесаки"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-02",
+      "name": "Shirube",
+      "description": "【Shirube】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-03",
+      "name": "Самая счастливая «ярчайшая звезда» в мире",
+      "description": "【Shirube】Получите оценку A+ или выше {threshold} раз, продюсируя Ринами Химесаки"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-04",
+      "name": "Shirube +",
+      "description": "【Shirube】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-05",
+      "name": "Shirube ++",
+      "description": "【Shirube】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-06",
+      "name": "Shirube +++",
+      "description": "【Shirube】Повысьте уровень тренировки Ринами Химесаки до {threshold}"
     },
     {
       "id": "achieve-i_card-hski-2-000-04",
@@ -3814,6 +3904,36 @@
       "id": "achieve-i_card-ttmr-3-018-06",
       "name": "Garakuta Road +++",
       "description": "【Garakuta Road】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-01",
+      "name": "Сияние суперзвезды",
+      "description": "【Shirube】Пройдите Финальный экзамен во время продюсирования Темари Цукимуры"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-02",
+      "name": "Shirube",
+      "description": "【Shirube】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-03",
+      "name": "Позовешь меня?",
+      "description": "【Shirube】Получите оценку A+ или выше {threshold} раз, продюсируя Темари Цукимура"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-04",
+      "name": "Shirube +",
+      "description": "【Shirube】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-05",
+      "name": "Shirube ++",
+      "description": "【Shirube】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-06",
+      "name": "Shirube +++",
+      "description": "【Shirube】Повысьте уровень тренировки Темари Цукимуры до {threshold}"
     },
     {
       "id": "achieve-i_card-ttmr-3-021-01",

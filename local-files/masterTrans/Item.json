@@ -312,6 +312,24 @@
       "acquisitionRouteDescription": "Продюсирование"
     },
     {
+      "id": "item-exchange-event-quiz-001-01-a",
+      "name": "Ответ А на вопрос 1: «5 миллионов»",
+      "description": "Предмет для ответа на вопрос 1 «Предновогодней викторины Hatsuboshi☆!»\nВопрос: По состоянию на прямую трансляцию от 21.12.2026, какое число ближе всего к общему количеству попыток Продюсирования H.I.F, включая как отборочное прослушивание, так и основное событие?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-01-b",
+      "name": "Ответ B на вопрос 1: «30 миллионов»",
+      "description": "Предмет для ответа на вопрос 1 «Предновогодней викторины Hatsuboshi☆!»\nВопрос: По состоянию на прямую трансляцию от 21.12.2026, какое число ближе всего к общему количеству попыток Продюсирования H.I.F, включая как отборочное прослушивание, так и основное событие?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-01-c",
+      "name": "Ответ C на вопрос 1: «50 миллионов»",
+      "description": "Предмет для ответа на вопрос 1 «Предновогодней викторины Hatsuboshi☆!»\nВопрос: По состоянию на прямую трансляцию от 21.12.2026, какое число ближе всего к общему количеству попыток Продюсирования H.I.F, включая как отборочное прослушивание, так и основное событие?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
       "id": "item-friend_coin",
       "name": "Монета друзей",
       "description": "Монета для гачи друзей",
@@ -505,6 +523,12 @@
     },
     {
       "id": "item-gashaticket-new-wednesday-26-1118-1",
+      "name": "Билет на среду в Gakumas-гаче",
+      "description": "Билет для использования в среду в Gakumas-гаче",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-new-wednesday-26-1202-1",
       "name": "Билет на среду в Gakumas-гаче",
       "description": "Билет для использования в среду в Gakumas-гаче",
       "acquisitionRouteDescription": ""
@@ -948,6 +972,12 @@
       "acquisitionRouteDescription": "Продюсирование и др."
     },
     {
+      "id": "item-medal-research-event-011",
+      "name": "Тануки-семинар",
+      "description": "Предмет, который можно обменять на различные награды в магазине события",
+      "acquisitionRouteDescription": "Продюсирование и др."
+    },
+    {
       "id": "item-medal-story-character-introduction-001",
       "name": "Дни, когда мы бежали вместе",
       "description": "Предмет, который можно обменять на различные награды в магазине события",
@@ -1048,6 +1078,12 @@
       "name": "Медаль фестиваля Hatsuboshi",
       "description": "Предмет, который можно обменять на различные награды в магазине события",
       "acquisitionRouteDescription": "Событие «Наш последний культурный фестиваль», продюсирование"
+    },
+    {
+      "id": "item-medal-unit-event-001",
+      "name": "Легендарный постер, взывающий к раздору",
+      "description": "Предмет, который можно обменять на различные награды в магазине события",
+      "acquisitionRouteDescription": "Продюсирование и др."
     },
     {
       "id": "item-memory_exchange-class1",
@@ -1152,6 +1188,12 @@
       "acquisitionRouteDescription": "Гача и др."
     },
     {
+      "id": "item-piece-idol_amao-3-023",
+      "name": "Фрагмент [Unbalance] Мао Аримуры",
+      "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
+      "acquisitionRouteDescription": "Гача и др."
+    },
+    {
       "id": "item-piece-idol_atbm-1-000",
       "name": "Фрагмент [Школьная жизнь] Цубамэ Амаи",
       "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
@@ -1184,6 +1226,12 @@
     {
       "id": "item-piece-idol_atbm-3-018",
       "name": "Фрагмент [Kuraiai] Цубамэ Амаи",
+      "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
+      "acquisitionRouteDescription": "Гача и др."
+    },
+    {
+      "id": "item-piece-idol_atbm-3-020",
+      "name": "Фрагмент [Unbalance] Цубамэ Амаи",
       "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
       "acquisitionRouteDescription": "Гача и др."
     },
@@ -1418,6 +1466,12 @@
     {
       "id": "item-piece-idol_hrnm-3-018",
       "name": "Фрагмент [SUGAR FLAVOR] Ринами Химесаки",
+      "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
+      "acquisitionRouteDescription": "Гача и др."
+    },
+    {
+      "id": "item-piece-idol_hrnm-3-019",
+      "name": "Фрагмент [Shirube] Ринами Химесаки",
       "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
       "acquisitionRouteDescription": "Гача и др."
     },
@@ -2052,6 +2106,12 @@
       "acquisitionRouteDescription": "Гача и др."
     },
     {
+      "id": "item-piece-idol_ttmr-3-019",
+      "name": "Фрагмент [Shirube] Темари Цукимура",
+      "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
+      "acquisitionRouteDescription": "Гача и др."
+    },
+    {
       "id": "item-piece-idol_ttmr-3-021",
       "name": "Фрагмент [「Nee, icchau yo.」] Темари Цукимура",
       "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
@@ -2202,6 +2262,12 @@
       "acquisitionRouteDescription": "Турнир"
     },
     {
+      "id": "item-quiz-01-event-001-exchange",
+      "name": "Билет с ответом на вопрос 1 «Предновогодней викторины Hatsuboshi☆!»",
+      "description": "Предмет, который можно обменять на предмет с ответом в «Предновогодней викторине Hatsuboshi☆!», обмен по вопросу 1",
+      "acquisitionRouteDescription": ""
+    },
+    {
       "id": "item-research-event-001",
       "name": "Стикер Асари-сэнсэя",
       "description": "Предмет для повторного выбора навыков записи в событии «Семинар по Продюсированию от Асари-сэнсэя»",
@@ -2257,6 +2323,12 @@
     },
     {
       "id": "item-research-event-010",
+      "name": "Стикер Асари-сэнсэя",
+      "description": "Предмет для повторного выбора навыков записи в событии «Семинар по Продюсированию от Асари-сэнсэя»",
+      "acquisitionRouteDescription": "Продюсирование и др."
+    },
+    {
+      "id": "item-research-event-011",
       "name": "Стикер Асари-сэнсэя",
       "description": "Предмет для повторного выбора навыков записи в событии «Семинар по Продюсированию от Асари-сэнсэя»",
       "acquisitionRouteDescription": "Продюсирование и др."
@@ -2356,6 +2428,12 @@
       "name": "Значок поддержки",
       "description": "Предмет для использования в магазинах обмена",
       "acquisitionRouteDescription": "Конвертация поддержки и др."
+    },
+    {
+      "id": "item-ticket-unit-event-001",
+      "name": "Закладка для разблокировки сюжета",
+      "description": "Предмет, используемый для разблокировки сюжетов в мультисценарном событии",
+      "acquisitionRouteDescription": "Событие с несколькими сценариями"
     }
   ]
 }

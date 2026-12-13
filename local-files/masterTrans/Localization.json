@@ -362,6 +362,54 @@
       "description": "Получите улучшенную Карту Навыка"
     },
     {
+      "id": "setting.refine.confirm",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.card_sub_deck_change_confirm",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.card_sub_deck_change_confirm.description",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.card_sub_deck_change_skip_confirm",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.card_sub_deck_change_skip_confirm.description",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.reroll_confirm",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.reroll_confirm.description",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.setup_exit_confirm",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.setup_exit_confirm.description",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.setup_reroll_confirm",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.refine.confirm.setup_reroll_confirm.description",
+      "description": "Подготовка"
+    },
+    {
+      "id": "setting.top.tab.refine",
+      "description": "Подготовка"
+    },
+    {
       "id": "shop.need_init.description",
       "description": "Получение информации.\nПожалуйста, обновите."
     },
@@ -376,6 +424,18 @@
     {
       "id": "startup.gasha_point_expire_sheet.bottom_message",
       "description": "Гача, в которой можно получить эти обменные очки"
+    },
+    {
+      "id": "story_event.story_reward",
+      "description": "Сюжеты тематических событий"
+    },
+    {
+      "id": "story_event.unit_story.unlock_item.complete_prefix_label",
+      "description": "Все закладки для открытия сюжетов получены"
+    },
+    {
+      "id": "story_event.unit_story.unlock_item.prefix_label",
+      "description": "До закладки для открытия сюжета"
     },
     {
       "id": "story.idol.others.birthday",

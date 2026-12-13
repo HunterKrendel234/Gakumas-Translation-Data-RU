@@ -1252,6 +1252,21 @@
       "text": "(Ох, как бы мне хотелось помочь…!)"
     },
     {
+      "supportCardId": "s_card-2-0085",
+      "number": 1,
+      "text": "Простите, что опоздала!\nВернись!"
+    },
+    {
+      "supportCardId": "s_card-2-0085",
+      "number": 2,
+      "text": "Раз уж мы здесь,\nвсё будет хорошо!"
+    },
+    {
+      "supportCardId": "s_card-2-0085",
+      "number": 3,
+      "text": "Да!\nМы победим монстра!"
+    },
+    {
       "supportCardId": "s_card-3-0000",
       "number": 1,
       "text": "На, откуси кусочек!"
@@ -2995,6 +3010,36 @@
       "supportCardId": "s_card-3-0115",
       "number": 3,
       "text": "Кажется, я начинаю понимать,\nв чём прелесть фастфуда."
+    },
+    {
+      "supportCardId": "s_card-3-0116",
+      "number": 1,
+      "text": "Цубамэ, ты готова?"
+    },
+    {
+      "supportCardId": "s_card-3-0116",
+      "number": 2,
+      "text": "Ага. Только не отставай."
+    },
+    {
+      "supportCardId": "s_card-3-0116",
+      "number": 3,
+      "text": "Взаимно.\nНу что, начинаем игру."
+    },
+    {
+      "supportCardId": "s_card-3-0117",
+      "number": 1,
+      "text": "Попробуй моё супер-блюдо,\nHatsuboshi-яки!"
+    },
+    {
+      "supportCardId": "s_card-3-0117",
+      "number": 2,
+      "text": "Это же не просто окономияки...\nЧто ты вообще туда положила?!"
+    },
+    {
+      "supportCardId": "s_card-3-0117",
+      "number": 3,
+      "text": "Хе, придётся попробовать, чтобы узнать!"
     },
     {
       "supportCardId": "s_card-3-0122",
