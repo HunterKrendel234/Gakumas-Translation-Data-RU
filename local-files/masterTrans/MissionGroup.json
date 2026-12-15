@@ -18,6 +18,10 @@
       "name": "Миссия айдола: Котонэ"
     },
     {
+      "id": "dearness_normal-mission_hkne_01",
+      "name": "Миссия айдола: Канаэ"
+    },
+    {
       "id": "dearness_normal-mission_hmsz_01",
       "name": "Миссия айдола: Мисудзу"
     },
@@ -220,6 +224,10 @@
     {
       "id": "mission_group-daily-001",
       "name": "Ежедневное задание"
+    },
+    {
+      "id": "mission_group-refine-refine_plan1-001",
+      "name": ""
     },
     {
       "id": "mission_group-release_memorial_1",
@@ -772,6 +780,26 @@
     {
       "id": "mission-group-highscorerush-event-016_5",
       "name": "Месяц улучшения айдолов Кунио Дзюо 〜Мерцание звезд〜"
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_1",
+      "name": ""
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_2",
+      "name": ""
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_3",
+      "name": ""
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_4",
+      "name": ""
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_5",
+      "name": ""
     },
     {
       "id": "mission-group-main-story-event-001_1",

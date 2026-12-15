@@ -723,10 +723,24 @@
     },
     {
       "helpCategoryId": "help-lesson",
+      "id": "lesson-cardstatusenchant",
+      "order": 22,
+      "name": "Рост",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/3d2813fde5599e5bd61e8a2439fcf3d3cdab67c7607ae43493b8e5abcd123c83/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-lesson",
       "id": "lesson-effect",
       "order": 12,
       "name": "Срабатывающие эффекты",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/abeb3386f07efef535671b3020899fc69338d8295f8d0a4a493349a13bab028c/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-lesson",
+      "id": "lesson-examstatusenchant",
+      "order": 21,
+      "name": "Длительные эффекты",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/50bc80ab21a178c68e1fbde6a7a3780a5b466c764e74b55c2e7175851202f7f8/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-lesson",
@@ -1679,6 +1693,83 @@
       "order": 2,
       "name": "Сезоны",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/547bbb580caa4b53b4890d062528f0c60f17e6dcf7751bb5daa75041fe6017fe/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine",
+      "order": 1,
+      "name": "О TOPS",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/c8902297ef852f989fa33f634afa0d0b4c3cade07d46e2332c033541c5bc6577/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-approach",
+      "order": 5,
+      "name": "Как играть в TOPS",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/3652ab07679979a9fc0dab41818a9c14b072180467965cc859237fc10f8d8933/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-details",
+      "order": 2,
+      "name": "Расписание событий",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/c87395239627a80f8c2cc6cf9d2867eda55978c531133dd79a48ef7fc8bb4627/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-exam",
+      "order": 7,
+      "name": "Экзамены TOPS",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/d21f95c44aae6732171f735e85705a521351b53b7d0590aeb879ea89c051c558/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-lesson",
+      "order": 6,
+      "name": "Уроки TOPS",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/3f347da7d0a4b687340770d2b560e0019e3259cf9eb1e73263e15eaecb1028ce/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-main-memory",
+      "order": 3,
+      "name": "Настройка основной записи",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/1c0912fd6cb6c64328521d8cbccc55b99c65312c23e061893209b3acce0eff33/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-mission",
+      "order": 10,
+      "name": "Миссии TOPS",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/f28b48b703dfea1cbed30ad9ee010cfb5b2505f0d1bffa5347a0756903af3f67/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-others",
+      "order": 11,
+      "name": "Другое",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/f5bfeda79b9d23735810ad807175af5f0be323d5fbec83cd9fe62c7e8f2d6be9/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-ranking-class",
+      "order": 9,
+      "name": "Ранги и рейтинги",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/24d0a6aa3b925efcac6a14f57b38227645d75ebed448a70aa1b0dccbcbd2df4c/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-retry",
+      "order": 8,
+      "name": "Повторные попытки",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/1561d3b5e6969e71591a0b94ee098448f7877bcc9b76d455afe2a3b13f351c9f/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-sub-memory",
+      "order": 4,
+      "name": "Настройка дополнительной записи",
+      "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/f17cef7e5e22701365bd5150aecd33f436c7a79210a762a3ae2e9752d33b055f/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-research-event",
