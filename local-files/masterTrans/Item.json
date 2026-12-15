@@ -186,6 +186,12 @@
       "acquisitionRouteDescription": "Режим продюсирования события и т. д."
     },
     {
+      "id": "item-coin-highscorerush-event-017",
+      "name": "Starlight",
+      "description": "Предмет для ивент-гачи «Месяц тренировок айдолов Кунио Дзюо ~Сияние звезд~ (Мисудзу Хатая/Лилья Кацураги)»",
+      "acquisitionRouteDescription": "Режим продюсирования события и т. д."
+    },
+    {
       "id": "item-common-idol_card-piece-r",
       "name": "Фрагмент R-айдола",
       "description": "Предмет для пробуждения R-айдолов (продюсирование)",
@@ -327,6 +333,72 @@
       "id": "item-exchange-event-quiz-001-01-c",
       "name": "Ответ C на вопрос 1: «50 миллионов»",
       "description": "Предмет для ответа на вопрос 1 «Предновогодней викторины Hatsuboshi☆!»\nВопрос: По состоянию на прямую трансляцию от 21.12.2026, какое число ближе всего к общему количеству попыток Продюсирования H.I.F, включая как отборочное прослушивание, так и основное событие?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-a",
+      "name": "Ответ А на 2-й вопрос: «Цубамэ»",
+      "description": "Предмет для ответа на 2-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Какой айдол изображен на Карте Поддержки, которую можно получить в Сюжетном ивенте «Новогодние дела Hatsuboshi Academy»?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-b",
+      "name": "Ответ B на 2-й вопрос: «Темари»",
+      "description": "Предмет для ответа на 2-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Какой айдол изображен на Карте Поддержки, которую можно получить в Сюжетном ивенте «Новогодние дела Hatsuboshi Academy»?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-c",
+      "name": "Ответ C на 2-й вопрос: «Котонэ»",
+      "description": "Предмет для ответа на 2-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Какой айдол изображен на Карте Поддержки, которую можно получить в Сюжетном ивенте «Новогодние дела Hatsuboshi Academy»?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-d",
+      "name": "Ответ D на 2-й вопрос: «Сэна»",
+      "description": "Предмет для ответа на 2-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Какой айдол изображен на Карте Поддержки, которую можно получить в Сюжетном ивенте «Новогодние дела Hatsuboshi Academy»?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-03-a",
+      "name": "Ответ A на 3-й вопрос: «Boar-yeah!»",
+      "description": "Предмет для ответа на 3-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Какая из следующих строчек текста встречается во время следующего лайва Gravure Gacha?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-03-b",
+      "name": "Ответ B на 3-й вопрос: «Когда звонят колокола, эй-ухнем!»",
+      "description": "Предмет для ответа на 3-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Какая из следующих строчек текста встречается во время следующего лайва Gravure Gacha?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-03-c",
+      "name": "Ответ C на 3-й вопрос: «В любом случае! Это к удаче!»",
+      "description": "Предмет для ответа на 3-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Какая из следующих строчек текста встречается во время следующего лайва Gravure Gacha?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-a",
+      "name": "Ответ A на 4-й вопрос: «12 раз»",
+      "description": "Предмет для ответа на 4-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Сколько раз в игровом лайве «Garakuta Road» поется «Doya»?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-b",
+      "name": "Ответ B на 4-й вопрос: «16 раз»",
+      "description": "Предмет для ответа на 4-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Сколько раз в игровом лайве «Garakuta Road» поется «Doya»?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-c",
+      "name": "Ответ C на 4-й вопрос: «24 раза»",
+      "description": "Предмет для ответа на 4-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Сколько раз в игровом лайве «Garakuta Road» поется «Doya»?",
+      "acquisitionRouteDescription": "Подтвердить"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-d",
+      "name": "Ответ D на 4-й вопрос: «32 раза»",
+      "description": "Предмет для ответа на 4-й вопрос «Та-да☆ Предновогодней викторины Hatsuboshi!»\nВопрос: Сколько раз в игровом лайве «Garakuta Road» поется «Doya»?",
       "acquisitionRouteDescription": "Подтвердить"
     },
     {
@@ -529,6 +601,12 @@
     },
     {
       "id": "item-gashaticket-new-wednesday-26-1202-1",
+      "name": "Билет на среду в Gakumas-гаче",
+      "description": "Билет для использования в среду в Gakumas-гаче",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-new-wednesday-26-1216-1",
       "name": "Билет на среду в Gakumas-гаче",
       "description": "Билет для использования в среду в Gakumas-гаче",
       "acquisitionRouteDescription": ""
@@ -1388,6 +1466,12 @@
     {
       "id": "item-piece-idol_hmsz-3-020",
       "name": "Фрагмент [「Nee, icchau yo.」] Мисудзу Хатаи",
+      "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
+      "acquisitionRouteDescription": "Гача и др."
+    },
+    {
+      "id": "item-piece-idol_hmsz-3-022",
+      "name": "Фрагмент [Kaisou Lullaby] Мисудзу Хатая",
       "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
       "acquisitionRouteDescription": "Гача и др."
     },
@@ -2266,6 +2350,30 @@
       "name": "Билет с ответом на вопрос 1 «Предновогодней викторины Hatsuboshi☆!»",
       "description": "Предмет, который можно обменять на предмет с ответом в «Предновогодней викторине Hatsuboshi☆!», обмен по вопросу 1",
       "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-quiz-02-event-001-exchange",
+      "name": "Билет с ответом на вопрос 2 «Предновогодней викторины Hatsuboshi☆!»",
+      "description": "Предмет, который можно обменять на предмет с ответом в «Предновогодней викторине Hatsuboshi☆!», обмен по вопросу 2",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-quiz-03-event-001-exchange",
+      "name": "Билет с ответом на вопрос 3 «Предновогодней викторины Hatsuboshi☆!»",
+      "description": "Предмет, который можно обменять на предмет с ответом в «Предновогодней викторине Hatsuboshi☆!», обмен по вопросу 3",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-quiz-04-event-001-exchange",
+      "name": "Билет с ответом на вопрос 4 «Предновогодней викторины Hatsuboshi☆!»",
+      "description": "Предмет, который можно обменять на предмет с ответом в «Предновогодней викторине Hatsuboshi☆!», обмен по вопросу 4",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-refine_global-001",
+      "name": "Сертификат TOPS",
+      "description": "Предмет, используемый в Обменнике TOPS",
+      "acquisitionRouteDescription": "Миссии TOPS"
     },
     {
       "id": "item-research-event-001",

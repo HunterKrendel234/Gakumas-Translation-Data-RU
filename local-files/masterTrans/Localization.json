@@ -282,6 +282,18 @@
       "description": "#祝学マス2周年 #初星学園通知表"
     },
     {
+      "id": "refine.retire.description",
+      "description": "Завершить прохождение TOPS и вернуться на главный экран?\\n<color=#u:Negative>※ Текущие данные TOPS будут удалены\\n※ Миссия «Достигнуть ранга 〇» не будет засчитана</color>"
+    },
+    {
+      "id": "refine.retire.description_home",
+      "description": "Завершить прохождение TOPS?\\n<color=#u:Negative>※ Текущие данные TOPS будут удалены\\n※ Миссия «Достигнуть ранга 〇» не будет засчитана</color>"
+    },
+    {
+      "id": "refine.schedule.step.setup.description",
+      "description": "Используйте P-Очки для улучшения, удаления, изменения или настройки Карт Навыка, обмена P-Напитков, а также для восстановления или увеличения максимальной Выносливости."
+    },
+    {
       "id": "research_event.target_idol_sheet.description",
       "description": "Только подходящие P-Айдолы могут участвовать в режиме события."
     },
@@ -360,54 +372,6 @@
     {
       "id": "setting.produce.support_event_produce_card_upgrade",
       "description": "Получите улучшенную Карту Навыка"
-    },
-    {
-      "id": "setting.refine.confirm",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.card_sub_deck_change_confirm",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.card_sub_deck_change_confirm.description",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.card_sub_deck_change_skip_confirm",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.card_sub_deck_change_skip_confirm.description",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.reroll_confirm",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.reroll_confirm.description",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.setup_exit_confirm",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.setup_exit_confirm.description",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.setup_reroll_confirm",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.refine.confirm.setup_reroll_confirm.description",
-      "description": "Подготовка"
-    },
-    {
-      "id": "setting.top.tab.refine",
-      "description": "Подготовка"
     },
     {
       "id": "shop.need_init.description",

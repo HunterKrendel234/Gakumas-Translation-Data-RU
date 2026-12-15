@@ -4786,6 +4786,106 @@
       "name": "Завершите все миссии 5-го дня"
     },
     {
+      "id": "mission-highscorerush-event-017-mission_11",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_12",
+      "name": "Завершить продюсирование с Вокалом Мисудзу Хатаи 1000 или выше"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_13",
+      "name": "Наберите общую оценку продюсирования {threshold} с Мисудзу Хатаей"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_14",
+      "name": "Наберите в общей сложности {threshold} очков продюсерской оценки с Лильей Кацураги"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_16",
+      "name": "Завершите все миссии 1-го дня"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_21",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_22",
+      "name": "Поднимите Визуал Лильи Кацураги до 1000 или выше и завершите продюсирование"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_23",
+      "name": "Наберите общую оценку продюсирования {threshold} с Мисудзу Хатаей"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_24",
+      "name": "Наберите в общей сложности {threshold} очков продюсерской оценки с Лильей Кацураги"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_26",
+      "name": "Выполните все задания 2-го дня"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_31",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_32",
+      "name": "Сдайте Финальный экзамен {threshold} раз, продюсируя Мисудзу Хатая"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_33",
+      "name": "Наберите общую оценку продюсирования {threshold} с Мисудзу Хатаей"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_34",
+      "name": "Наберите в общей сложности {threshold} очков продюсерской оценки с Лильей Кацураги"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_36",
+      "name": "Выполните все задания 3-го дня"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_41",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_42",
+      "name": "Сдайте Финальный экзамен {threshold} раз, продюсируя Мисудзу Хатая"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_43",
+      "name": "Наберите общую оценку продюсирования {threshold} с Мисудзу Хатаей"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_44",
+      "name": "Наберите в общей сложности {threshold} очков продюсерской оценки с Лильей Кацураги"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_46",
+      "name": "Выполните все задания 4-го дня"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_51",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_52",
+      "name": "Сдайте Финальный экзамен {threshold} раз, продюсируя Мисудзу Хатая"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_53",
+      "name": "Наберите общую оценку продюсирования {threshold} с Мисудзу Хатаей"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_54",
+      "name": "Наберите в общей сложности {threshold} очков продюсерской оценки с Лильей Кацураги"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_56",
+      "name": "Выполните все задания 5-го дня"
+    },
+    {
       "id": "mission-main-story-event-001-mission_11",
       "name": "Потратьте {threshold} AP"
     },
@@ -6412,6 +6512,170 @@
     {
       "id": "mission-panel-mission-2-9",
       "name": "Собрать в общей сложности {threshold} P-Очков"
+    },
+    {
+      "id": "mission-refine_plan1-001-001",
+      "name": "Прорвитесь через секции {threshold} TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-002",
+      "name": "В Сезоне 0 Плана Чутьё получите в общей сложности {threshold} копий Карты Навыка «Выражение α»"
+    },
+    {
+      "id": "mission-refine_plan1-001-003",
+      "name": "В Сезоне 0 Плана Чутьё получите в общей сложности {threshold} копий Карты Навыка «Суждение α»"
+    },
+    {
+      "id": "mission-refine_plan1-001-004",
+      "name": "В Сезоне 0 Плана Чутьё получите в общей сложности {threshold} копий Карты Навыка «Адаптивность α»"
+    },
+    {
+      "id": "mission-refine_plan1-001-005",
+      "name": "В Сезоне 0 Плана Чутьё получите в общей сложности {threshold} копий Карты Навыка «Мастерство α»"
+    },
+    {
+      "id": "mission-refine_plan1-001-006",
+      "name": "В Сезоне 0 Плана Чутьё получите в общей сложности {threshold} копий Карты Навыка «Профессионализм α»"
+    },
+    {
+      "id": "mission-refine_plan1-001-007",
+      "name": "В Сезоне 0 Плана Чутьё получите в общей сложности {threshold} копий Карты Навыка «Совершенствование α»"
+    },
+    {
+      "id": "mission-refine_plan1-001-008",
+      "name": "Потратьте {threshold} P-Очков в TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-009",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-010",
+      "name": "Получите в общей сложности {threshold} P-Напитков в TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-011",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-012",
+      "name": "Настройте Карты Навыка {threshold} раз в TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-013",
+      "name": "Завершите {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-amao-001",
+      "name": "Вместе с Мао Аримурой пройдите Секцию 4 Сезона 0 Плана Чутьё в TOPS и получите Ранг 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-amao-002",
+      "name": "Вместе с Мао Аримурой пройдите Секцию 6 TOPS и получите Ранг 5\n【Условие】Продюсирование Айдола Плана Чутьё"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-atbm-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Цубамэ Амаей и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-atbm-002",
+      "name": "Пройдите 6-й раздел TOPS с Цубамэ Амаей и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-fktn-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Котонэ Фудзитой и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-fktn-002",
+      "name": "Пройдите 6-й раздел TOPS с Котонэ Фудзитой и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hkne-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Канаэ Хиватари и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hkne-002",
+      "name": "Пройдите 6-й раздел TOPS с Канаэ Хиватари и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hmsz-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Мисудзу Хатаей и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hmsz-002",
+      "name": "Пройдите 6-й раздел TOPS с Мисудзу Хатаей и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hrnm-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Ринами Химесаки и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hrnm-002",
+      "name": "Пройдите 6-й раздел TOPS с Ринами Химесаки и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hski-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Саки Ханами и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hski-002",
+      "name": "Пройдите 6-й раздел TOPS с Саки Ханами и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hume-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Умэ Ханами и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hume-002",
+      "name": "Пройдите 6-й раздел TOPS с Умэ Ханами и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-jsna-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Сэной Дзюо и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-jsna-002",
+      "name": "Пройдите 6-й раздел TOPS с Сэной Дзюо и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-kcna-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Тиной Курамото и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-kcna-002",
+      "name": "Пройдите 6-й раздел TOPS с Тиной Курамото и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-kllj-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Лильей Кацураги и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-kllj-002",
+      "name": "Пройдите 6-й раздел TOPS с Лильей Кацураги и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-shro-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Хиро Синосавой и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-shro-002",
+      "name": "Пройдите 6-й раздел TOPS с Хиро Синосавой и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-ssmk-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Сумикой Сиун и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-ssmk-002",
+      "name": "Пройдите 6-й раздел TOPS с Сумикой Сиун и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-ttmr-001",
+      "name": "Пройдите 4-й раздел TOPS плана «Чутьё» сезона 0 с Темари Цукимурой и достигните 7-го ранга"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-ttmr-002",
+      "name": "Пройдите 6-й раздел TOPS с Темари Цукимурой и достигните 5-го ранга\n【Условие】Продюсирование айдола плана «Чутьё»"
     },
     {
       "id": "mission-release_mission-1-1",
@@ -9060,6 +9324,30 @@
     {
       "id": "achieve-i_card-hmsz-3-020-06",
       "name": "【「Nee, icchau yo.」】Повысьте уровень тренировки Мисудзу Хатаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-01",
+      "name": "【Kaisou Lullaby】Пройдите Финальный экзамен во время продюсирования Мисудзу Хатаи"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-02",
+      "name": "【Kaisou Lullaby】Повысьте уровень тренировки Мисудзу Хатаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-03",
+      "name": "【Kaisou Lullaby】Получите оценку A+ или выше {threshold} раз, продюсируя Мисудзу Хатая"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-04",
+      "name": "【Kaisou Lullaby】Повысьте уровень тренировки Мисудзу Хатаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-05",
+      "name": "【Kaisou Lullaby】Повысьте уровень тренировки Мисудзу Хатаи до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-06",
+      "name": "【Kaisou Lullaby】Повысьте уровень тренировки Мисудзу Хатаи до {threshold}"
     },
     {
       "id": "achieve-i_card-hrnm-2-000-04",
@@ -11810,6 +12098,38 @@
       "name": "Примите участие в Турнире {threshold} раз с Мао Аримурой"
     },
     {
+      "id": "achieve-p_idol-amao-refine-001",
+      "name": "Преодолейте {threshold} секций в TOPS с Мао Аримурой"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Мао Аримурой"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-003",
+      "name": "Получите в общей сложности {threshold} карт навыка в TOPS с Мао Аримурой"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-004",
+      "name": "Используйте карты навыка {threshold} раз в TOPS с Мао Аримурой"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Мао Аримурой"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Мао Аримурой"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-007",
+      "name": "Настройте карты навыка {threshold} раз в TOPS с Мао Аримурой"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-008",
+      "name": "Выполните {threshold} заданий, появляющихся во время уроков и экзаменов в TOPS с Мао Аримурой"
+    },
+    {
       "id": "achieve-p_idol-atbm-000",
       "name": "Увидьте True End с Цубамэ Амаей"
     },
@@ -11960,6 +12280,38 @@
     {
       "id": "achieve-p_idol-atbm-039",
       "name": "Примите участие в Турнире {threshold} раз с Цубамэ Амайей"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Цубамэ Амая"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Цубамэ Амая"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Цубамэ Амая"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Цубамэ Амая"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Цубамэ Амая"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Цубамэ Амаей"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Цубамэ Амаей"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Цубамэ Амаей"
     },
     {
       "id": "achieve-p_idol-card-amao-002-1",
@@ -12334,6 +12686,38 @@
       "name": "Примите участие в Турнире {threshold} раз с Котонэ Фудзитой"
     },
     {
+      "id": "achieve-p_idol-fktn-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Котонэ Фудзита"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Котонэ Фудзита"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Котонэ Фудзита"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Котонэ Фудзита"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Котонэ Фудзита"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Котонэ Фудзитой"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Котонэ Фудзитой"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Котонэ Фудзитой"
+    },
+    {
       "id": "achieve-p_idol-hkne-000",
       "name": "Увидьте True End Канаэ Хиватари"
     },
@@ -12464,6 +12848,38 @@
     {
       "id": "achieve-p_idol-hkne-039",
       "name": "Примите участие в Турнире {threshold} раз с Канаэ Хиватари"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Канаэ Хиватари"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Канаэ Хиватари"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Канаэ Хиватари"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Канаэ Хиватари"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Канаэ Хиватари"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Канаэ Хиватари"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Канаэ Хиватари"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Канаэ Хиватари"
     },
     {
       "id": "achieve-p_idol-hmsz-000",
@@ -12616,6 +13032,38 @@
     {
       "id": "achieve-p_idol-hmsz-039",
       "name": "Примите участие в Турнире {threshold} раз с Мисудзу Хатаей"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Мисудзу Хатая"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Мисудзу Хатая"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Мисудзу Хатая"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Мисудзу Хатая"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Мисудзу Хатая"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Мисудзу Хатаей"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Мисудзу Хатаей"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Мисудзу Хатаей"
     },
     {
       "id": "achieve-p_idol-hrnm-000",
@@ -12774,6 +13222,38 @@
       "name": "Примите участие в Турнире {threshold} раз с Ринами Химесаки"
     },
     {
+      "id": "achieve-p_idol-hrnm-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Ринами Химесаки"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Ринами Химесаки"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Ринами Химесаки"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Ринами Химесаки"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Ринами Химесаки"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Ринами Химесаки"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Ринами Химесаки"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Ринами Химесаки"
+    },
+    {
       "id": "achieve-p_idol-hski-000",
       "name": "Увидьте True End с Саки Ханами"
     },
@@ -12930,6 +13410,38 @@
       "name": "Примите участие в Турнире {threshold} раз с Саки Ханами"
     },
     {
+      "id": "achieve-p_idol-hski-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Саки Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Саки Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Саки Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Саки Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Саки Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Саки Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Саки Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Саки Ханами"
+    },
+    {
       "id": "achieve-p_idol-hume-000",
       "name": "Просмотрите True End с Умэ Ханами"
     },
@@ -13080,6 +13592,38 @@
     {
       "id": "achieve-p_idol-hume-039",
       "name": "Примите участие в Турнире {threshold} раз с Умэ Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Умэ Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Умэ Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Умэ Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Умэ Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Умэ Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Умэ Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Умэ Ханами"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Умэ Ханами"
     },
     {
       "id": "achieve-p_idol-jsna-000",
@@ -13238,6 +13782,38 @@
       "name": "Примите участие в Турнире {threshold} раз с Сэной Дзюо"
     },
     {
+      "id": "achieve-p_idol-jsna-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Сэна Дзюо"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Сэна Дзюо"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Сэна Дзюо"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Сэна Дзюо"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Сэна Дзюо"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Сэной Дзюо"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Сэной Дзюо"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Сэной Дзюо"
+    },
+    {
       "id": "achieve-p_idol-kcna-000",
       "name": "Просмотрите True End с Тина Курамото"
     },
@@ -13390,6 +13966,38 @@
       "name": "Примите участие в Турнире {threshold} раз с Тиной Курамото"
     },
     {
+      "id": "achieve-p_idol-kcna-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Тина Курамото"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Тина Курамото"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Тина Курамото"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Тина Курамото"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Тина Курамото"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Тиной Курамото"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Тиной Курамото"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Тиной Курамото"
+    },
+    {
       "id": "achieve-p_idol-kllj-000",
       "name": "Увидьте True End с Лильей Кацураги"
     },
@@ -13540,6 +14148,38 @@
     {
       "id": "achieve-p_idol-kllj-039",
       "name": "Примите участие в Турнире {threshold} раз с Лильей Кацураги"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Лилья Кацураги"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Лилья Кацураги"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Лилья Кацураги"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Лилья Кацураги"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Лилья Кацураги"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Лильей Кацураги"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Лильей Кацураги"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Лильей Кацураги"
     },
     {
       "id": "achieve-p_idol-shro-000",
@@ -13698,6 +14338,38 @@
       "name": "Примите участие в Турнире {threshold} раз с Хиро Синосавой"
     },
     {
+      "id": "achieve-p_idol-shro-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Хиро Синосава"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Хиро Синосава"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Хиро Синосава"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Хиро Синосава"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Хиро Синосава"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Хиро Синосавой"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Хиро Синосавой"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Хиро Синосавой"
+    },
+    {
       "id": "achieve-p_idol-ssmk-000",
       "name": "Просмотрите True End с Сумика Сиун"
     },
@@ -13848,6 +14520,38 @@
     {
       "id": "achieve-p_idol-ssmk-039",
       "name": "Примите участие в Турнире {threshold} раз с Сумикой Сиун"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Сумика Сиун"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Сумика Сиун"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Сумика Сиун"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Сумика Сиун"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Сумика Сиун"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Сумикой Сиун"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Сумикой Сиун"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Сумикой Сиун"
     },
     {
       "id": "achieve-p_idol-ttmr-000",
@@ -14004,6 +14708,38 @@
     {
       "id": "achieve-p_idol-ttmr-039",
       "name": "Примите участие в Турнире {threshold} раз с Темари Цукимурой"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-001",
+      "name": "Пройдите {threshold} секций в TOPS с Темари Цукимура"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-002",
+      "name": "Потратьте {threshold} P-Очков в TOPS с Темари Цукимура"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-003",
+      "name": "Получите всего {threshold} Карт Навыка в TOPS с Темари Цукимура"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-004",
+      "name": "Используйте Карты Навыка {threshold} раз в TOPS с Темари Цукимура"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-005",
+      "name": "Используйте P-Напитки {threshold} раз в TOPS с Темари Цукимурой"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-006",
+      "name": "Получите в общей сложности {threshold} P-Предметов в TOPS с Темари Цукимурой"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-007",
+      "name": "Измените карты навыка {threshold} раз в TOPS с Темари Цукимурой"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-008",
+      "name": "Выполните {threshold} миссий, появляющихся во время Уроков и Экзаменов в TOPS с Темари Цукимурой"
     },
     {
       "id": "achievement_char_hume-024",

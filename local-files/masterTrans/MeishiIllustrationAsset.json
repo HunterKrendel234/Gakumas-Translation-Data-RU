@@ -2438,6 +2438,22 @@
       "name": "Месяц улучшений ~Мерцание звезд~ Котонэ Фудзита [Бронза]"
     },
     {
+      "id": "highscore-rush-hmsz-002-ranking-001",
+      "name": "Месяц улучшения～Мерцание звезд～ Котонэ Фудзита [Радужный]"
+    },
+    {
+      "id": "highscore-rush-hmsz-002-ranking-002",
+      "name": "Месяц улучшения～Мерцание звезд～ Котонэ Фудзита [Золотой]"
+    },
+    {
+      "id": "highscore-rush-hmsz-002-ranking-003",
+      "name": "Месяц улучшения～Мерцание звезд～ Котонэ Фудзита [Серебряный]"
+    },
+    {
+      "id": "highscore-rush-hmsz-002-ranking-004",
+      "name": "Месяц улучшения～Мерцание звезд～ Котонэ Фудзита [Бронзовый]"
+    },
+    {
       "id": "highscore-rush-hrnm-001-ranking-001",
       "name": "Месяц улучшений ~Мерцание звезд~ Ринами Химесаки [Радуга]"
     },
@@ -3402,6 +3418,10 @@
       "name": "Yumepashi"
     },
     {
+      "id": "shro-birthday-stream-logo-001",
+      "name": "День рождения Хиро Синосавы 2026"
+    },
+    {
       "id": "sign-amao-02",
       "name": "Мао Аримура"
     },
@@ -3652,6 +3672,118 @@
     {
       "id": "stamp-ttmr-03",
       "name": ""
+    },
+    {
+      "id": "tops-sense-amao-05",
+      "name": "TOPS Чутьё Мао Аримура, ранг 5"
+    },
+    {
+      "id": "tops-sense-amao-07-000",
+      "name": "TOPS Чутьё, сезон 0: Мао Аримура, ранг 7"
+    },
+    {
+      "id": "tops-sense-atbm-05",
+      "name": "TOPS Чутьё Цубамэ Амая, ранг 5"
+    },
+    {
+      "id": "tops-sense-atbm-07-000",
+      "name": "TOPS Чутьё, сезон 0: Цубамэ Амая, ранг 7"
+    },
+    {
+      "id": "tops-sense-fktn-05",
+      "name": "TOPS Чутьё Котонэ Фудзита, ранг 5"
+    },
+    {
+      "id": "tops-sense-fktn-07-000",
+      "name": "TOPS Чутьё, сезон 0: Котонэ Фудзита, ранг 7"
+    },
+    {
+      "id": "tops-sense-hkne-05",
+      "name": "TOPS Чутьё Канаэ Хиватари, ранг 5"
+    },
+    {
+      "id": "tops-sense-hkne-07-000",
+      "name": "TOPS Чутьё, сезон 0: Канаэ Химаватари, ранг 7"
+    },
+    {
+      "id": "tops-sense-hmsz-05",
+      "name": "TOPS Чутьё Мисудзу Хатая, ранг 5"
+    },
+    {
+      "id": "tops-sense-hmsz-07-000",
+      "name": "TOPS Чутьё, сезон 0: Мисудзу Хатая, ранг 7"
+    },
+    {
+      "id": "tops-sense-hrnm-05",
+      "name": "TOPS Чутьё Ринами Химесаки, ранг 5"
+    },
+    {
+      "id": "tops-sense-hrnm-07-000",
+      "name": "TOPS Чутьё, сезон 0: Ринами Химесаки, ранг 7"
+    },
+    {
+      "id": "tops-sense-hski-05",
+      "name": "TOPS Чутьё Саки Ханами, ранг 5"
+    },
+    {
+      "id": "tops-sense-hski-07-000",
+      "name": "TOPS Чутьё, сезон 0: Саки Ханами, ранг 7"
+    },
+    {
+      "id": "tops-sense-hume-05",
+      "name": "TOPS Чутьё Умэ Ханами, ранг 5"
+    },
+    {
+      "id": "tops-sense-hume-07-000",
+      "name": "TOPS Чутьё, сезон 0: Умэ Ханами, ранг 7"
+    },
+    {
+      "id": "tops-sense-jsna-05",
+      "name": "TOPS Чутьё Сэна Дзюо, ранг 5"
+    },
+    {
+      "id": "tops-sense-jsna-07-000",
+      "name": "TOPS Чутьё, сезон 0: Сэна Дзюо, ранг 7"
+    },
+    {
+      "id": "tops-sense-kcna-05",
+      "name": "TOPS Чутьё Тина Курамото, ранг 5"
+    },
+    {
+      "id": "tops-sense-kcna-07-000",
+      "name": "TOPS Чутьё, сезон 0: Тина Курамото, ранг 7"
+    },
+    {
+      "id": "tops-sense-kllj-05",
+      "name": "TOPS Чутьё Лилья Кацураги, ранг 5"
+    },
+    {
+      "id": "tops-sense-kllj-07-000",
+      "name": "TOPS Чутьё, сезон 0: Лилья Кацураги, ранг 7"
+    },
+    {
+      "id": "tops-sense-shro-05",
+      "name": "TOPS Чутьё Хиро Синосава, ранг 5"
+    },
+    {
+      "id": "tops-sense-shro-07-000",
+      "name": "TOPS Чутьё, сезон 0: Хиро Синосава, ранг 7"
+    },
+    {
+      "id": "tops-sense-ssmk-05",
+      "name": "TOPS Чутьё Сумика Сиун, ранг 5"
+    },
+    {
+      "id": "tops-sense-ssmk-07-000",
+      "name": "TOPS Чутьё, сезон 0: Сумика Сиун, ранг 7"
+    },
+    {
+      "id": "tops-sense-ttmr-05",
+      "name": "TOPS Чутьё Темари Цукимура, ранг 5"
+    },
+    {
+      "id": "tops-sense-ttmr-07-000",
+      "name": "TOPS Чутьё, сезон 0: Темари Цукимура, ранг 7"
     },
     {
       "id": "ttmr-birthday-stream-logo-001",
