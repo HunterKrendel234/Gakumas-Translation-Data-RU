@@ -56,12 +56,12 @@
     {
       "id": "Convert_002",
       "produceDescriptions": [],
-      "name": "Урок "
+      "name": "Урок"
     },
     {
       "id": "Convert_ConditionThreshold",
       "produceDescriptions": [],
-      "name": "Урок пройден"
+      "name": "Прогресс урока "
     },
     {
       "id": "Convert_ConditionThreshold_NotClear",
@@ -129,7 +129,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "начало: Эта карта помещается в руку "
+          "text": " начало: Эта карта помещается в руку "
         }
       ],
       "name": ""
@@ -145,7 +145,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -155,7 +155,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка, ориентированные на получение "
+          "text": " Карты Навыка, ориентированные на получение "
         }
       ],
       "name": "Карта активного навыка"
@@ -290,7 +290,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличен\n"
+          "text": " — прирост повышен.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -310,7 +310,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка без эффекта прироста не затрагиваются\n"
+          "text": " — эффект действует только на карты с таким приростом.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -350,10 +350,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не затрагиваются "
+          "text": "не затрагиваются."
         }
       ],
-      "name": "Увеличение прироста энергии"
+      "name": "Энергия "
     },
     {
       "id": "Label_BlockReduce",
@@ -376,7 +376,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост снижен\n"
+          "text": " — прирост снижен.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -396,7 +396,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка без эффекта прироста не затрагиваются\nЗначение прироста не упадет до 0\n"
+          "text": " — эффект действует только на карты с таким приростом. Прирост не упадёт до 0.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -436,7 +436,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не затрагиваются "
+          "text": "не затрагиваются."
         }
       ],
       "name": "Снижение прироста энергии"
@@ -587,7 +587,7 @@
           "text": "затраты не затрагиваются "
         }
       ],
-      "name": "Увеличение стоимости"
+      "name": "Стоимость "
     },
     {
       "id": "Label_CostAggressiveAdd",
@@ -620,7 +620,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " увеличена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Увеличение стоимости мотивации"
@@ -656,7 +656,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " снижена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Снижение стоимости мотивации"
@@ -724,10 +724,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " увеличена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
-      "name": "Увеличение стоимости очков полной силы"
+      "name": "Расход очков полной силы "
     },
     {
       "id": "Label_CostFullPowerPointReduce",
@@ -760,7 +760,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " снижена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Снижение стоимости очков полной силы"
@@ -796,7 +796,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " увеличена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Увеличение стоимости концентрации"
@@ -832,7 +832,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " снижена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Снижение стоимости концентрации"
@@ -868,7 +868,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " увеличена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Увеличение стоимости хорошего настроя"
@@ -904,7 +904,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " увеличена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Увеличение стоимости отличного настроя"
@@ -940,7 +940,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " снижена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Снижение стоимости отличного настроя"
@@ -976,7 +976,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " снижена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Снижение стоимости хорошего настроя"
@@ -1015,7 +1015,7 @@
           "text": "увеличена "
         }
       ],
-      "name": "Увеличение стоимости выносливости"
+      "name": "Расход выносливости "
     },
     {
       "id": "Label_CostPenetrateReduce",
@@ -1051,7 +1051,7 @@
           "text": "снижена "
         }
       ],
-      "name": "Снижение стоимости выносливости"
+      "name": "Расход выносливости "
     },
     {
       "id": "Label_CostReduce",
@@ -1087,7 +1087,7 @@
           "text": "затраты не затрагиваются "
         }
       ],
-      "name": "Снижение стоимости"
+      "name": "Стоимость "
     },
     {
       "id": "Label_CostReviewAdd",
@@ -1120,7 +1120,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " увеличена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Стоимость впечатления"
@@ -1156,7 +1156,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижена\nНе влияет на затраты в других состояниях улучшения "
+          "text": " снижена\nНе влияет на затраты в других состояниях улучшения "
         }
       ],
       "name": "Снижение стоимости впечатления"
@@ -1223,7 +1223,7 @@
           "text": "Без учета улучшений или дебаффов увеличивает целевой эффект "
         }
       ],
-      "name": "Множитель"
+      "name": "×"
     },
     {
       "id": "Label_ExamAddGrowEffect",
@@ -1256,7 +1256,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "До конца производительность этой Карты Навыка изменится "
+          "text": " До конца производительность этой Карты Навыка изменится "
         }
       ],
       "name": "Рост "
@@ -1282,7 +1282,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1302,7 +1302,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1338,7 +1338,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1358,7 +1358,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Дополнительно "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1394,7 +1394,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижен на это значение "
+          "text": " — расход указанного количества."
         }
       ],
       "name": "Снижение Мотивации"
@@ -1462,7 +1462,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост снижен на 33% "
+          "text": " — прирост −33%. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1534,7 +1534,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен на это значение "
+          "text": " увеличен на это значение "
         }
       ],
       "name": "Фиксированная Энергия"
@@ -1560,7 +1560,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не увеличится "
+          "text": " не увеличится "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1628,7 +1628,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Получите карту навыка. Карты Навыка, полученные в этом "
+          "text": "Создать карту навыка. После завершения этапа «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -1638,7 +1638,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Convert_002",
-          "text": "Урок "
+          "text": "Урок"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1648,10 +1648,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "удаляются в конце "
+          "text": "» она исчезнет."
         }
       ],
-      "name": "Генерация"
+      "name": "Новая карта"
     },
     {
       "id": "Label_ExamCardDraw",
@@ -1680,7 +1680,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Получает дубликат карты навыка. Карты Навыка, полученные в этом "
+          "text": "Создать копию карты навыка. После завершения этапа «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -1700,7 +1700,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "удаляются в конце "
+          "text": "» копия исчезнет."
         }
       ],
       "name": "Дубликат "
@@ -1726,7 +1726,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1746,7 +1746,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         }
       ],
       "name": "Мотивация "
@@ -1762,7 +1762,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "За каждую +1 мотивации, "
+          "text": "За 1 ед. мотивации: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1782,7 +1782,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличен на 1"
+          "text": " +1."
         }
       ],
       "name": "Мотивация "
@@ -1922,7 +1922,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Convert_002",
-          "text": "Улучшено во время Урока "
+          "text": "Урок"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1932,10 +1932,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "еще не закончился: Карта Навыка улучшена "
+          "text": " — карта улучшена до конца этапа."
         }
       ],
-      "name": "Улучшено во время Урока"
+      "name": "Улучшение до конца урока"
     },
     {
       "id": "Label_ExamConcentrationLessonMultipleAdditive",
@@ -1958,7 +1958,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-связанный "
+          "text": " → "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1968,7 +1968,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1978,7 +1978,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — дополнительный прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1998,7 +1998,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         }
       ],
       "name": "Повышение уверенности"
@@ -2024,7 +2024,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2034,7 +2034,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост и затраты Выносливости увеличены на 100%\n\n▼Этап 2\n"
+          "text": " — прирост и расход выносливости +100%.\n\n▼Этап 2\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2044,7 +2044,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2054,7 +2054,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличен на 150%, а затраты Выносливости увеличены на 100%\nЗа каждую использованную Карту Навыка, "
+          "text": " — прирост +150%, расход выносливости +100%.\nЗа каждую разыгранную карту: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2074,7 +2074,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "1 "
+          "text": "1."
         }
       ],
       "name": "Уверенность "
@@ -2090,7 +2090,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Стойка "
+          "text": "Перейти в стойку «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2110,7 +2110,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменить на\nЕсли уже "
+          "text": "».\nЕсли «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2130,7 +2130,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ": меняется на Этап 2\n\n▼Этап 1\n"
+          "text": "» уже активна, перейти на этап 2.\n\n▼Этап 1\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2140,7 +2140,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2150,7 +2150,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост и затраты Выносливости увеличены на 100%\n\n▼Этап 2\n"
+          "text": " — прирост и расход выносливости +100%.\n\n▼Этап 2\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2160,7 +2160,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2170,7 +2170,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличен на 150%, а затраты Выносливости увеличены на 100%\nЗа каждую использованную Карту Навыка, "
+          "text": " — прирост +150%, расход выносливости +100%.\nЗа каждую разыгранную карту: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2190,7 +2190,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "1 "
+          "text": "1."
         }
       ],
       "name": "Уверенность "
@@ -2304,7 +2304,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": "— прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2324,7 +2324,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2360,7 +2360,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": "— прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2380,7 +2380,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2393,7 +2393,7 @@
           "text": ""
         }
       ],
-      "name": "Увеличение Энтузиазма"
+      "name": "Прирост энтузиазма"
     },
     {
       "id": "Label_ExamEnthusiasticTurnAdd",
@@ -2452,7 +2452,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "количество оставшихся ходов увеличено"
+          "text": " количество оставшихся ходов увеличено"
         }
       ],
       "name": "Дополнительный ход"
@@ -2478,7 +2478,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменить: "
+          "text": " — при переходе: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2498,7 +2498,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+1/ "
+          "text": "+1.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -2518,7 +2518,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " — карты навыков из резерва переходят в руку.\n"
+          "text": " — карты переходят в руку.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2548,7 +2548,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2558,7 +2558,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Увеличивает прирост на 200%\nв начале следующего хода\n"
+          "text": " — прирост +200%.\nВ начале следующего хода стойка «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2578,7 +2578,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "состояние удалено\n"
+          "text": "» снимается.\nПока активна «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2598,7 +2598,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "состояние еще не удалено: "
+          "text": "», "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -2618,10 +2618,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не может быть изменено "
+          "text": " не меняется."
         }
       ],
-      "name": "Полная Сила "
+      "name": "Полная сила"
     },
     {
       "id": "Label_ExamFullPowerLessonMultipleAdditive",
@@ -2644,7 +2644,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-связанный "
+          "text": " → "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2654,7 +2654,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2664,7 +2664,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — дополнительный прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2684,7 +2684,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         }
       ],
       "name": "Улучшение полной силы"
@@ -2720,7 +2720,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "составляет 10 или более: в начале следующего хода 10 "
+          "text": " ≥ 10. Тогда в начале следующего хода потратить 10 ед. ресурса «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2740,7 +2740,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "потрачено, и Стойка "
+          "text": "» и перейти в стойку «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2760,7 +2760,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменить "
+          "text": "»."
         }
       ],
       "name": "Очки полной силы"
@@ -2786,7 +2786,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2806,7 +2806,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2842,7 +2842,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2862,7 +2862,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Дополнительно "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2898,7 +2898,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижен на это значение "
+          "text": " — значение снижается на указанную величину."
         }
       ],
       "name": "Снижение очков Полной Силы"
@@ -2924,7 +2924,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Использовать "
+          "text": " — расход указанного количества."
         }
       ],
       "name": "Снижение Полной Силы "
@@ -2960,7 +2960,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Генерация "
+          "text": "Новая карта"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2970,7 +2970,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "на: "
+          "text": " на: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2990,7 +2990,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "карта состояния "
+          "text": " карта состояния "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3000,7 +3000,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Генерация"
+          "text": "Новая карта"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3026,7 +3026,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3036,7 +3036,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3056,7 +3056,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Увеличивает\n"
+          "text": ".\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3112,7 +3112,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "За каждую 1 ед. Энтузиазма, "
+          "text": "За 1 ед. энтузиазма: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3122,7 +3122,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3132,7 +3132,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличивается на 1\nВ конце хода: "
+          "text": " +1.\nВ конце хода: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3152,7 +3152,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "сбрасывается до 0 "
+          "text": "сбрасывается до 0."
         }
       ],
       "name": "Энтузиазм"
@@ -3168,7 +3168,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3178,7 +3178,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост −"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3198,7 +3198,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "уменьшено "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3224,7 +3224,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "За каждую 1 ед. Стресса, "
+          "text": "За 1 ед. стресса: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3234,7 +3234,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3244,7 +3244,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост уменьшается на 1 "
+          "text": " −1."
         }
       ],
       "name": "Стресс "
@@ -3260,7 +3260,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3270,7 +3270,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост снижен на 33% "
+          "text": " — прирост −33%. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3404,7 +3404,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост −"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3424,7 +3424,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "уменьшено "
+          "text": ". "
         }
       ],
       "name": "Робкий"
@@ -3440,7 +3440,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "За каждую +1 ед. Робости, "
+          "text": "За 1 ед. робости: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3460,7 +3460,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост уменьшается на 1"
+          "text": " −1."
         }
       ],
       "name": "Робкий"
@@ -3476,7 +3476,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3486,7 +3486,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не увеличится "
+          "text": " не увеличится "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3558,7 +3558,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "За каждое Уменьшение руки берете на 1 Карту Навыка меньше в начале хода "
+          "text": "В начале хода берите на 1 карту меньше за каждый уровень эффекта."
         }
       ],
       "name": "Уменьшение руки "
@@ -3620,7 +3620,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "За каждую 1 ед. Мышечной боли ваша Выносливость снижается на 1 в начале хода "
+          "text": "В начале хода теряете 1 ед. выносливости за 1 ед. усталости."
         }
       ],
       "name": "Усталость"
@@ -3646,7 +3646,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3666,7 +3666,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3716,7 +3716,7 @@
     {
       "id": "Label_ExamLesson",
       "produceDescriptions": [],
-      "name": "Парам. "
+      "name": "Параметр"
     },
     {
       "id": "Label_ExamLessonBuffAdditive",
@@ -3739,7 +3739,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3759,7 +3759,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3795,7 +3795,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3815,7 +3815,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Дополнительно "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3851,7 +3851,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-связанный "
+          "text": " → "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3861,7 +3861,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3871,7 +3871,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — дополнительный прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3891,7 +3891,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3927,7 +3927,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижен на это значение "
+          "text": " — расход указанного количества."
         }
       ],
       "name": "Снижение Концентрации"
@@ -3943,7 +3943,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3953,7 +3953,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3973,7 +3973,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         }
       ],
       "name": "Концентрация "
@@ -3989,7 +3989,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "За каждую 1 ед. Концентрации, "
+          "text": "За 1 ед. концентрации: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3999,7 +3999,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4009,7 +4009,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличен на 1 "
+          "text": " +1."
         }
       ],
       "name": "Концентрация "
@@ -4035,7 +4035,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4045,7 +4045,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост меньше чем "
+          "text": " прирост меньше чем "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4121,7 +4121,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4131,7 +4131,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост меньше чем "
+          "text": " прирост меньше чем "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4207,7 +4207,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4217,7 +4217,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен на это значение "
+          "text": " увеличен на это значение "
         }
       ],
       "name": "Фиксированный параметр"
@@ -4243,7 +4243,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " прирост составляет "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4309,7 +4309,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "или "
+          "text": " и "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4329,7 +4329,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "За каждую 1 ед. минимального значения, "
+          "text": " — берётся меньшее значение. За 1 ед.: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4339,7 +4339,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4349,7 +4349,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличить прирост на 2% (макс. 50%) "
+          "text": " — прирост +2% (до 50%). "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4385,7 +4385,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " прирост составляет "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4441,7 +4441,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4451,7 +4451,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Увеличивает получаемое количество на 25% и/ "
+          "text": " — прирост +25%.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4471,7 +4471,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "и "
+          "text": ", "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4491,7 +4491,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "и "
+          "text": " и "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4511,7 +4511,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "получаемое количество уменьшается на 1"
+          "text": " — прирост −1."
         }
       ],
       "name": "Metamorphosis (Выступление) "
@@ -4527,7 +4527,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4537,7 +4537,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Увеличивает получаемое количество на 25% и/ "
+          "text": " — прирост +25%.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4557,7 +4557,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "и "
+          "text": ", "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4577,7 +4577,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "и "
+          "text": " и "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4597,7 +4597,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "получаемое количество уменьшается на 1"
+          "text": " — прирост −1."
         }
       ],
       "name": "Metamorphosis (Выступление) "
@@ -4643,7 +4643,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "и "
+          "text": " и "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4663,7 +4663,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "и "
+          "text": " и "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4683,7 +4683,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Увеличивает получаемое количество на 1 и/ "
+          "text": " Увеличивает получаемое количество на 1 и/ "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4693,7 +4693,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4703,7 +4703,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Уменьшает получаемое количество на 25% \n\n"
+          "text": " Уменьшает получаемое количество на 25% \n\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4779,7 +4779,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "и "
+          "text": " и "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4799,7 +4799,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "и "
+          "text": " и "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4819,7 +4819,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Увеличивает получаемое количество на 1 и/ "
+          "text": " Увеличивает получаемое количество на 1 и/ "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4829,7 +4829,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4839,7 +4839,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Уменьшает получаемое количество на 25% \n\n"
+          "text": " Уменьшает получаемое количество на 25% \n\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4895,7 +4895,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4905,7 +4905,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост и затраты Выносливости снижены на 100%\nПри удалении: "
+          "text": " — прирост и расход выносливости −100%.\nПри выходе из стойки: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4925,7 +4925,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+5/ "
+          "text": "+5, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4945,7 +4945,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+1\n"
+          "text": "+1.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4965,7 +4965,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменение или удаление состояния: "
+          "text": " или выход из стоек: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4985,7 +4985,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+10\n"
+          "text": "+10.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5005,7 +5005,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменение: все Карты Навыка "
+          "text": ": все карты навыков получают "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardGrowEffectType",
@@ -5025,7 +5025,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+10\n"
+          "text": " +10.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5045,7 +5045,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " "
+          "text": " — это стойка «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5065,7 +5065,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Уровень 3, поэтому нельзя изменить с "
+          "text": "» на этапе 3. Из стойки «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5085,7 +5085,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "на "
+          "text": "» в «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5105,7 +5105,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Нельзя изменить на "
+          "text": "» перейти нельзя.\nПри переходе из «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5125,7 +5125,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "на "
+          "text": "» в «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5145,7 +5145,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменение: "
+          "text": "» эффекты выхода из стойки «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5165,7 +5165,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "эффекты удаления не активируются "
+          "text": "» не срабатывают."
         }
       ],
       "name": "Расслабление "
@@ -5181,7 +5181,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Стойка "
+          "text": "Перейти в стойку «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5201,7 +5201,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменить \n "
+          "text": "».\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5211,7 +5211,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5221,7 +5221,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост и затраты Выносливости снижены на 100%\nПри удалении: "
+          "text": " — прирост и расход выносливости −100%.\nПри выходе из стойки: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5241,7 +5241,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+5/ "
+          "text": "+5, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5261,7 +5261,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+1\n"
+          "text": "+1.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5281,7 +5281,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменение или удаление состояния: "
+          "text": " или выход из стоек: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5301,7 +5301,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+10\n"
+          "text": "+10.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5321,7 +5321,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменение: все Карты Навыка "
+          "text": ": все карты навыков получают "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardGrowEffectType",
@@ -5341,7 +5341,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+10\n"
+          "text": " +10.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5361,7 +5361,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " "
+          "text": " — это стойка «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5381,7 +5381,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Уровень 3, поэтому нельзя изменить с "
+          "text": "» на этапе 3. Из стойки «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5401,7 +5401,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "на "
+          "text": "» в «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5421,7 +5421,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Нельзя изменить на "
+          "text": "» перейти нельзя.\nПри переходе из «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5441,7 +5441,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "на "
+          "text": "» в «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5461,7 +5461,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменение: "
+          "text": "» эффекты выхода из стойки «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5481,7 +5481,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "эффекты удаления не активируются "
+          "text": "» не срабатывают."
         }
       ],
       "name": "Расслабление "
@@ -5523,7 +5523,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5533,7 +5533,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличен на 50% "
+          "text": " — прирост +50%. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5569,7 +5569,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5589,7 +5589,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5625,7 +5625,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5645,7 +5645,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Дополнительно "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5681,7 +5681,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " "
+          "text": " → "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5691,7 +5691,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5701,7 +5701,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — бонус за эффект «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5721,7 +5721,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", он увеличивается на 10% за каждый ход "
+          "text": "»: +10% к приросту за каждый ход действия. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5757,7 +5757,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижен на это значение "
+          "text": " — расход указанного количества."
         }
       ],
       "name": "Сильное снижение "
@@ -5783,7 +5783,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижен на это значение "
+          "text": " — расход указанного количества."
         }
       ],
       "name": "Снижение Хорошего настроя"
@@ -5799,7 +5799,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Можно использовать дополнительную Карту Навыка"
+          "text": "Можно разыграть ещё одну карту навыка."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5812,7 +5812,7 @@
           "text": ""
         }
       ],
-      "name": "Увеличение использования карт навыков"
+      "name": "Доп. розыгрыш"
     },
     {
       "id": "Label_ExamPlayableValueAdd_Produce",
@@ -5825,10 +5825,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Можно использовать дополнительную Карту Навыка в этом ходу "
+          "text": "В этом ходу можно разыграть ещё одну карту навыка."
         }
       ],
-      "name": "Увеличение использования карт навыков"
+      "name": "Доп. розыгрыш"
     },
     {
       "id": "Label_ExamPlayableValueHold",
@@ -5841,7 +5841,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "В конце хода: неиспользованные применения Карт Навыка переносятся на следующий ход"
+          "text": "Неиспользованные розыгрыши карт переносятся на следующий ход. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5877,7 +5877,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5887,7 +5887,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост и затраты Выносливости снижены на 50%\nПри удалении, "
+          "text": " — прирост и расход выносливости −50%.\nПри выходе из стойки: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5907,7 +5907,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+5/ "
+          "text": "+5, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5927,7 +5927,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+1\n\n▼Уровень 2\n "
+          "text": "+1.\n\n▼Этап 2\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5937,7 +5937,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5947,7 +5947,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост и затраты Выносливости снижены на 75%\nПри удалении, "
+          "text": " — прирост и расход выносливости −75%.\nПри выходе из стойки: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5967,7 +5967,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+8/ "
+          "text": "+8, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5987,7 +5987,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+5/ "
+          "text": "+5, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6007,7 +6007,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+1 "
+          "text": "+1."
         }
       ],
       "name": "Сбережение "
@@ -6023,7 +6023,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Стойка "
+          "text": "Перейти в стойку «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6043,7 +6043,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменить на\nЕсли уже "
+          "text": "».\nЕсли «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6063,7 +6063,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ": меняется на Этап 2\n\n▼Этап 1\n"
+          "text": "» уже активна, перейти на этап 2.\n\n▼Этап 1\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6073,7 +6073,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6083,7 +6083,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост и затраты Выносливости снижены на 50%\nПри удалении, "
+          "text": " — прирост и расход выносливости −50%.\nПри выходе из стойки: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6103,7 +6103,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+5/ "
+          "text": "+5, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6123,7 +6123,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+1\n\n▼Уровень 2\n "
+          "text": "+1.\n\n▼Этап 2\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6133,7 +6133,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6143,7 +6143,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост и затраты Выносливости снижены на 75%\nПри удалении, "
+          "text": " — прирост и расход выносливости −75%.\nПри выходе из стойки: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6163,7 +6163,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+8/ "
+          "text": "+8, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6183,7 +6183,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+5/ "
+          "text": "+5, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6203,7 +6203,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "+1 "
+          "text": "+1."
         }
       ],
       "name": "Сбережение "
@@ -6229,7 +6229,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6249,7 +6249,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6285,7 +6285,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6305,7 +6305,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Дополнительно "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6361,7 +6361,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6371,7 +6371,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Увеличение количества раз "
+          "text": " Увеличение количества раз "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6447,7 +6447,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6457,7 +6457,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "счетчик прироста увеличен\n"
+          "text": " счетчик прироста увеличен\n"
         }
       ],
       "name": "Дополнительная активация впечатления"
@@ -6483,7 +6483,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-связанный "
+          "text": " → "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6493,7 +6493,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6503,7 +6503,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост составляет "
+          "text": " — дополнительный прирост +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6523,7 +6523,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен "
+          "text": ". "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6559,7 +6559,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "снижен на это значение "
+          "text": " — расход указанного количества."
         }
       ],
       "name": "Снижение впечатления"
@@ -6585,7 +6585,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6595,7 +6595,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "на "
+          "text": " +"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6615,7 +6615,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " увеличено. В начале хода: Впечатление снижается на 1 "
+          "text": ". В начале хода впечатление снижается на 1."
         }
       ],
       "name": "Впечатление "
@@ -6631,7 +6631,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "В конце хода: увеличивается на 1 за каждое Впечатление "
+          "text": "В конце хода за 1 ед. впечатления: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6641,7 +6641,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6651,7 +6651,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличено на 1. В начале хода: Впечатление снижается на 1 "
+          "text": " +1. В начале хода впечатление снижается на 1."
         }
       ],
       "name": "Впечатление "
@@ -6712,7 +6712,7 @@
           "text": ""
         }
       ],
-      "name": "Увеличение стоимости выносливости"
+      "name": "Повышение расхода выносливости"
     },
     {
       "id": "Label_ExamStaminaConsumptionAddDown",
@@ -6810,7 +6810,7 @@
           "text": ""
         }
       ],
-      "name": "Снижение стоимости выносливости"
+      "name": "Снижение расхода выносливости"
     },
     {
       "id": "Label_ExamStaminaConsumptionDownAdd",
@@ -6882,7 +6882,7 @@
           "text": ""
         }
       ],
-      "name": "Снижение стоимости выносливости"
+      "name": "Снижение расхода выносливости"
     },
     {
       "id": "Label_ExamStaminaDamage",
@@ -7013,7 +7013,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "игнорируется, расходуется только выносливость "
+          "text": " игнорируется, расходуется только выносливость "
         }
       ],
       "name": "Расход выносливости"
@@ -7039,7 +7039,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "игнорируется, напрямую расходует Выносливость "
+          "text": " игнорируется, напрямую расходует Выносливость "
         }
       ],
       "name": "Расход выносливости"
@@ -7183,7 +7183,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Пока активно, срабатывает только при первом использовании этой карты\nпосле этого, "
+          "text": " Пока активно, срабатывает только при первом использовании этой карты\nпосле этого, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7203,7 +7203,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Пока активно, при выполнении указанного условия повторно используйте эту карту один раз за ход (не расходует стоимость Карты Навыка) "
+          "text": " Пока активно, при выполнении указанного условия повторно используйте эту карту один раз за ход (не расходует стоимость Карты Навыка) "
         }
       ],
       "name": "Повтор "
@@ -7239,7 +7239,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "на "
+          "text": " на "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -7295,7 +7295,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличивается на 1. При снижении Выносливости: воодушевление снижается на 1 "
+          "text": " увеличивается на 1. При снижении Выносливости: воодушевление снижается на 1 "
         }
       ],
       "name": "Воодушевление "
@@ -7321,7 +7321,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличен\n"
+          "text": " — прирост повышен.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7341,7 +7341,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка без эффекта прироста не затрагиваются\n"
+          "text": " — эффект действует только на карты с таким приростом.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7381,10 +7381,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не затрагиваются "
+          "text": "не затрагиваются."
         }
       ],
-      "name": "Увеличение очков Полной Силы"
+      "name": "Очки полной силы "
     },
     {
       "id": "Label_FullPowerPointReduce",
@@ -7407,7 +7407,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост снижен\n"
+          "text": " — прирост снижен.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7427,7 +7427,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка без эффекта прироста не затрагиваются\nЗначение прироста не упадет до 0\n"
+          "text": " — эффект действует только на карты с таким приростом. Прирост не упадёт до 0.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7467,7 +7467,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не затрагиваются "
+          "text": "не затрагиваются."
         }
       ],
       "name": "Снижение очков Полной Силы"
@@ -7515,7 +7515,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Если эта карта в руке в конце хода, "
+          "text": "Если карта осталась в руке в конце хода, она исключается до конца этапа «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7525,7 +7525,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Convert_002",
-          "text": "Урок "
+          "text": "Урок"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7535,10 +7535,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Переместить в Исключение до окончания "
+          "text": "»."
         }
       ],
-      "name": "Автоисключение "
+      "name": "Автоисключение"
     },
     {
       "id": "Label_LessonAdd",
@@ -7561,7 +7561,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличен\n"
+          "text": " — прирост повышен.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7571,7 +7571,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7581,7 +7581,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка без эффекта прироста не затрагиваются\n"
+          "text": " — эффект действует только на карты с таким приростом.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7621,10 +7621,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не затрагиваются "
+          "text": "не затрагиваются."
         }
       ],
-      "name": "Значение параметра"
+      "name": "Параметр "
     },
     {
       "id": "Label_LessonBonus",
@@ -7640,7 +7640,7 @@
           "text": "Увеличивает прирост параметров от Уроков, Самостоятельных уроков, Открытых уроков, Экзаменов и Прослушиваний "
         }
       ],
-      "name": "Бонус параметра"
+      "name": "Бонус параметра "
     },
     {
       "id": "Label_LessonBuffAdd",
@@ -7663,7 +7663,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " — прирост увеличен\n"
+          "text": " — прирост повышен.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7683,7 +7683,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " — бонус не действует на карты навыков, которые её не повышают\n"
+          "text": " — эффект действует только на карты с таким приростом.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7723,10 +7723,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не подвержены воздействию "
+          "text": "не затрагиваются."
         }
       ],
-      "name": "Увеличение значения Концентрации"
+      "name": "Концентрация "
     },
     {
       "id": "Label_LessonBuffReduce",
@@ -7765,7 +7765,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "счетчик прироста увеличен\n"
+          "text": " счетчик прироста увеличен\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7775,7 +7775,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7785,7 +7785,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка без эффекта прироста не затрагиваются\n"
+          "text": " Карты Навыка без эффекта прироста не затрагиваются\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7828,7 +7828,7 @@
           "text": "не затрагиваются "
         }
       ],
-      "name": "Кол-во улучшений пар-ра"
+      "name": "Число прибавок к параметру "
     },
     {
       "id": "Label_LessonCountReduce",
@@ -7851,7 +7851,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "количество прироста снижено\n"
+          "text": " количество прироста снижено\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7861,7 +7861,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7871,7 +7871,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "карты Навыка без эффекта прироста не затрагиваются\nКоличество прироста не упадет до 0\n"
+          "text": " карты Навыка без эффекта прироста не затрагиваются\nКоличество прироста не упадет до 0\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7985,7 +7985,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост снижен\n"
+          "text": " — прирост снижен.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7995,7 +7995,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Парам. "
+          "text": "Параметр"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8005,7 +8005,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка без эффекта прироста не затрагиваются\nЗначение прироста не упадет до 0\n "
+          "text": " — эффект действует только на карты с таким приростом. Прирост не упадёт до 0.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8045,7 +8045,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не затрагиваются "
+          "text": "не затрагиваются."
         }
       ],
       "name": "Значение параметра"
@@ -8092,7 +8092,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка, в основном дающие вспомогательные эффекты "
+          "text": " Карты Навыка, в основном дающие вспомогательные эффекты "
         }
       ],
       "name": "Карта ментального навыка "
@@ -8111,7 +8111,7 @@
           "text": "Активируется при перемещении этой Карты Навыка в указанное место\n(срабатывает до одного раза за ход) "
         }
       ],
-      "name": "Эффект при перемещении"
+      "name": "При перемещении "
     },
     {
       "id": "Label_NoDeckDuplication",
@@ -8124,10 +8124,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Нельзя иметь более одной, нельзя получить дополнительно или скопировать "
+          "text": "Можно иметь только одну такую карту. Получить вторую или скопировать её нельзя."
         }
       ],
-      "name": "Без дублей "
+      "name": "Без дубликатов"
     },
     {
       "id": "Label_OnHitEffect",
@@ -8163,7 +8163,7 @@
           "text": "исключая) "
         }
       ],
-      "name": "Прямой эффект"
+      "name": "Прямой эффект "
     },
     {
       "id": "Label_ParameterBuffMultiplePerTurnAdd",
@@ -8355,7 +8355,7 @@
           "text": "Запрещенные карты Навыка больше не появятся до конца продюсирования "
         }
       ],
-      "name": "Запрет Карты Навыка"
+      "name": "Запрет карты навыка "
     },
     {
       "id": "Label_ProduceCardGrowEffect",
@@ -8378,7 +8378,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "еще не закончилось: способность карты Навыка изменена\nНе влияет на карты Навыка без целевого эффекта "
+          "text": " еще не закончилось: способность карты Навыка изменена\nНе влияет на карты Навыка без целевого эффекта "
         }
       ],
       "name": "[Поддержка роста]"
@@ -8394,7 +8394,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Convert_002",
-          "text": "Один раз за Урок"
+          "text": "Урок"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8404,7 +8404,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ": После использования, "
+          "text": " — одно применение. После розыгрыша карта исключается, пока "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -8414,7 +8414,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Convert_002",
-          "text": "Урок "
+          "text": "Урок"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8424,35 +8424,35 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Переместить в исключенные до завершения "
+          "text": " не закончится."
         }
       ],
-      "name": "Один раз за Урок"
+      "name": "1 раз за урок"
     },
     {
       "id": "Label_ProduceCardPositionType_DeckFirst",
       "produceDescriptions": [],
-      "name": "Верх колоды"
+      "name": "поверх колоды"
     },
     {
       "id": "Label_ProduceCardPositionType_DeckLast",
       "produceDescriptions": [],
-      "name": "Низ колоды"
+      "name": "вниз колоды"
     },
     {
       "id": "Label_ProduceCardPositionType_DeckRandom",
       "produceDescriptions": [],
-      "name": "Случайная позиция в колоде"
+      "name": "в случайное место колоды"
     },
     {
       "id": "Label_ProduceCardPositionType_Grave",
       "produceDescriptions": [],
-      "name": "Выбросить "
+      "name": "в сброс"
     },
     {
       "id": "Label_ProduceCardPositionType_Hand",
       "produceDescriptions": [],
-      "name": "Ведущая рука "
+      "name": "в руку"
     },
     {
       "id": "Label_ProduceCardPositionType_Hold",
@@ -8475,7 +8475,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменение: Перемещается в руку\n"
+          "text": " Изменение: Перемещается в руку\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8493,7 +8493,7 @@
     {
       "id": "Label_ProduceCardPositionType_Lost",
       "produceDescriptions": [],
-      "name": "Удалено"
+      "name": "в исключённые"
     },
     {
       "id": "Label_ProduceCardUpgrade",
@@ -8911,7 +8911,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост увеличен\n"
+          "text": " — прирост повышен.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8931,7 +8931,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка без эффекта прироста не затрагиваются\n"
+          "text": " — эффект действует только на карты с таким приростом.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8971,10 +8971,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не затрагиваются "
+          "text": "не затрагиваются."
         }
       ],
-      "name": "Увеличение значения Впечатления"
+      "name": "Впечатление "
     },
     {
       "id": "Label_ReviewReduce",
@@ -8997,7 +8997,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "прирост снижен\n"
+          "text": " — прирост снижен.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9017,7 +9017,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка без эффекта прироста не затрагиваются\nЗначение прироста не упадет до 0\n"
+          "text": " — эффект действует только на карты с таким приростом. Прирост не упадёт до 0.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9057,7 +9057,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не затрагиваются "
+          "text": "не затрагиваются."
         }
       ],
       "name": "Снижение значения Впечатления"
@@ -9236,7 +9236,7 @@
           "text": "] — это стойки, каждая со своими эффектами  "
         }
       ],
-      "name": "Стойка "
+      "name": "Стойка"
     },
     {
       "id": "Label_StanceLock",
@@ -9259,7 +9259,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "и Фаза стойки не может быть изменена\nДаже если "
+          "text": " и Фаза стойки не может быть изменена\nДаже если "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9279,7 +9279,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "составляет 10 или более: пока этот эффект активен, "
+          "text": " составляет 10 или более: пока этот эффект активен, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9299,7 +9299,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "состояние Если в "
+          "text": " состояние Если в "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9319,7 +9319,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Если в состоянии, в конце хода "
+          "text": " Если в состоянии, в конце хода "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9339,7 +9339,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "состояние удаляется в конце хода "
+          "text": " состояние удаляется в конце хода "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -9352,7 +9352,7 @@
           "text": ""
         }
       ],
-      "name": "Фиксированная стойка"
+      "name": "Фиксация стойки "
     },
     {
       "id": "Label_StyleDot",
@@ -9370,7 +9370,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка, которые мешают "
+          "text": "Карты, которые мешают пройти этап «"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -9380,7 +9380,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Convert_002",
-          "text": "Урок "
+          "text": "Урок"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9390,10 +9390,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", например, предотвращая использование"
+          "text": "», например запрещают розыгрыш других карт."
         }
       ],
-      "name": "Карта Проблем"
+      "name": "Проблемные карты"
     }
   ]
 }

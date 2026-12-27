@@ -9,8 +9,8 @@
     {
       "type": "ProduceCardGrowEffectType_LessonAdd",
       "produceDescriptionLabelId": "Label_LessonAdd",
-      "name": "Парам. +",
-      "produceCardCustomizeDescription": "Парам. +"
+      "name": "Параметр +",
+      "produceCardCustomizeDescription": "Параметр +"
     },
     {
       "type": "ProduceCardGrowEffectType_LessonReduce",
@@ -21,8 +21,8 @@
     {
       "type": "ProduceCardGrowEffectType_LessonCountAdd",
       "produceDescriptionLabelId": "Label_LessonCountAdd",
-      "name": "Увелич. кол-ва параметров +",
-      "produceCardCustomizeDescription": "Увелич. кол-ва параметров +"
+      "name": "Число прибавок к параметру +",
+      "produceCardCustomizeDescription": "Число прибавок к параметру +"
     },
     {
       "type": "ProduceCardGrowEffectType_LessonCountReduce",
@@ -291,8 +291,8 @@
     {
       "type": "ProduceCardGrowEffectType_CostFullPowerPointAdd",
       "produceDescriptionLabelId": "Label_CostFullPowerPointAdd",
-      "name": "Стоимость полной силы +",
-      "produceCardCustomizeDescription": "Стоимость полной силы +"
+      "name": "Расход очков полной силы +",
+      "produceCardCustomizeDescription": "Расход очков полной силы +"
     },
     {
       "type": "ProduceCardGrowEffectType_LessonDependBlockAdd",
