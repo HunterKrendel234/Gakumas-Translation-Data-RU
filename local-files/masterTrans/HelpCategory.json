@@ -235,9 +235,9 @@
     {
       "id": "help-refine",
       "order": 101,
-      "name": "　",
+      "name": "TOPS — экзамен на ранг продюсера Hatsuboshi",
       "texts": [],
-      "hiddenHelpList": true
+      "hiddenHelpList": false
     },
     {
       "id": "help-research-event",

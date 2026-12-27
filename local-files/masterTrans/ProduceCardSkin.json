@@ -1,4 +1,12 @@
 {
+  "rules": {
+    "primaryKeys": [
+      "id",
+      "produceCardId",
+      "characterId",
+      "idolCardSkinId"
+    ]
+  },
   "data": [
     {
       "id": "p-card-skin_ido-3_069_mid-ssmk-01",

@@ -320,7 +320,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -340,7 +340,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -406,7 +406,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -426,7 +426,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -574,7 +574,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Расход выносливости"
+          "text": "Расход выносливости "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -714,7 +714,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -750,7 +750,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1002,7 +1002,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Расход выносливости"
+          "text": "Расход выносливости "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1038,7 +1038,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Расход выносливости"
+          "text": "Расход выносливости "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1074,7 +1074,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Расход выносливости"
+          "text": "Расход выносливости "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1922,7 +1922,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Convert_002",
-          "text": "Улучшено во время Урока"
+          "text": "Улучшено во время Урока "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2294,7 +2294,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Энтузиазм"
+          "text": "Энтузиазм "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2350,7 +2350,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Энтузиазм"
+          "text": "Энтузиазм "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2416,7 +2416,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Энтузиазм"
+          "text": "Энтузиазм "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2518,7 +2518,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Карты Навыка перемещаются в руку\n"
+          "text": " — карты навыков из резерва переходят в руку.\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2528,7 +2528,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Полная Сила "
+          "text": "«Полная сила»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2538,7 +2538,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "состояние: "
+          "text": ": "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2710,7 +2710,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2730,7 +2730,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2776,7 +2776,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2832,7 +2832,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2888,7 +2888,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2914,7 +2914,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2960,7 +2960,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Генерация"
+          "text": "Генерация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2980,7 +2980,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Улучшено во время Урока"
+          "text": "Улучшено во время Урока "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3086,7 +3086,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Энтузиазм"
+          "text": "Энтузиазм "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3142,7 +3142,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Энтузиазм"
+          "text": "Энтузиазм "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3636,7 +3636,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Усиление прироста параметров"
+          "text": "Усиление прироста параметров "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4025,7 +4025,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Изменение значения увеличения параметра"
+          "text": "Изменение значения увеличения параметра "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4197,7 +4197,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Фиксированный параметр"
+          "text": "Фиксированный параметр "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4233,7 +4233,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Величина увеличения параметров"
+          "text": "Величина увеличения параметров "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4375,7 +4375,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Величина увеличения параметров"
+          "text": "Величина увеличения параметров "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6993,7 +6993,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Without taking into account enhancements or debuffs, "
+          "text": "Без учёта усилений и ослаблений "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7003,7 +7003,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Energy "
+          "text": "Энергия "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7013,7 +7013,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "игнорируется, напрямую расходует Выносливость "
+          "text": "игнорируется, расходуется только выносливость "
         }
       ],
       "name": "Расход выносливости"
@@ -7311,7 +7311,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7331,7 +7331,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7351,7 +7351,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7371,7 +7371,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7397,7 +7397,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7417,7 +7417,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7437,7 +7437,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7457,7 +7457,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7551,7 +7551,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Значение параметра"
+          "text": "Значение параметра "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7591,7 +7591,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7611,7 +7611,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7653,7 +7653,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Focus "
+          "text": "Концентрация"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7663,7 +7663,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "увеличен прирост\n"
+          "text": " — прирост увеличен\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7673,7 +7673,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Концентрация "
+          "text": "Концентрация"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7683,7 +7683,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "не влияет на Карты Навыка без эффекта прироста\n"
+          "text": " — бонус не действует на карты навыков, которые её не повышают\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7693,7 +7693,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7713,7 +7713,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7755,7 +7755,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Кол-во улучшений пар-ра"
+          "text": "Кол-во улучшений пар-ра "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7795,7 +7795,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7815,7 +7815,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7841,7 +7841,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Кол-во улучшений пар-ра"
+          "text": "Кол-во улучшений пар-ра "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7881,7 +7881,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7901,7 +7901,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7975,7 +7975,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Значение параметра"
+          "text": "Значение параметра "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8015,7 +8015,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8035,7 +8035,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8150,7 +8150,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8941,7 +8941,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8961,7 +8961,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9027,7 +9027,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Отложенная активация"
+          "text": "Отложенная активация "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9047,7 +9047,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Длительный эффект"
+          "text": "Длительный эффект "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9269,7 +9269,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Очки полной силы"
+          "text": "Очки полной силы "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",

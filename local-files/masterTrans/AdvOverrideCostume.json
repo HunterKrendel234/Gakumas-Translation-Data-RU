@@ -1,4 +1,10 @@
 {
+  "rules": {
+    "primaryKeys": [
+      "id",
+      "targetCharacterId"
+    ]
+  },
   "data": [
     {
       "id": "kllj_reversi",

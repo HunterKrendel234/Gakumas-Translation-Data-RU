@@ -3237,7 +3237,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -3247,7 +3247,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3257,7 +3257,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3267,7 +3267,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3277,7 +3277,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3383,7 +3383,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -3393,7 +3393,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3403,7 +3403,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3413,7 +3413,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3423,7 +3423,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3529,7 +3529,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -3539,7 +3539,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3549,7 +3549,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3559,7 +3559,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3569,7 +3569,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3675,7 +3675,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -3685,7 +3685,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3695,7 +3695,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3705,7 +3705,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3715,7 +3715,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3821,7 +3821,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -3831,7 +3831,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3841,7 +3841,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3851,7 +3851,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3861,7 +3861,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3967,7 +3967,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -3977,7 +3977,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3987,7 +3987,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3997,7 +3997,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4007,7 +4007,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4113,7 +4113,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -4123,7 +4123,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4133,7 +4133,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4143,7 +4143,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4153,7 +4153,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4259,7 +4259,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -4269,7 +4269,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4279,7 +4279,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4289,7 +4289,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4299,7 +4299,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4405,7 +4405,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -4415,7 +4415,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4425,7 +4425,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4435,7 +4435,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4445,7 +4445,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4551,7 +4551,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -4561,7 +4561,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4571,7 +4571,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4581,7 +4581,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4591,7 +4591,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4697,7 +4697,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -4707,7 +4707,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4717,7 +4717,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4727,7 +4727,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4737,7 +4737,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4843,7 +4843,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -4853,7 +4853,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4863,7 +4863,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4873,7 +4873,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4883,7 +4883,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4989,7 +4989,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -4999,7 +4999,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5009,7 +5009,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5019,7 +5019,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5029,7 +5029,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5135,7 +5135,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -5145,7 +5145,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5155,7 +5155,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5165,7 +5165,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5175,7 +5175,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5281,7 +5281,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -5291,7 +5291,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5301,7 +5301,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5311,7 +5311,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5321,7 +5321,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5427,7 +5427,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -5437,7 +5437,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5447,7 +5447,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5457,7 +5457,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5467,7 +5467,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5573,7 +5573,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -5583,7 +5583,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5593,7 +5593,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5603,7 +5603,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5613,7 +5613,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5719,7 +5719,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -5729,7 +5729,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5739,7 +5739,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5749,7 +5749,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5759,7 +5759,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5865,7 +5865,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -5875,7 +5875,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5885,7 +5885,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5895,7 +5895,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5905,7 +5905,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6011,7 +6011,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -6021,7 +6021,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6031,7 +6031,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6041,7 +6041,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6051,7 +6051,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6157,7 +6157,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -6167,7 +6167,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6177,7 +6177,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6187,7 +6187,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6197,7 +6197,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6303,7 +6303,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -6313,7 +6313,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6323,7 +6323,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6333,7 +6333,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6343,7 +6343,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6449,7 +6449,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -6459,7 +6459,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6469,7 +6469,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6479,7 +6479,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6489,7 +6489,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6595,7 +6595,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -6605,7 +6605,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6615,7 +6615,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6625,7 +6625,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6635,7 +6635,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6741,7 +6741,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -6751,7 +6751,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6761,7 +6761,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6771,7 +6771,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6781,7 +6781,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6887,7 +6887,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -6897,7 +6897,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6907,7 +6907,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6917,7 +6917,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6927,7 +6927,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7033,7 +7033,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -7043,7 +7043,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7053,7 +7053,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7063,7 +7063,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7073,7 +7073,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7179,7 +7179,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -7189,7 +7189,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7199,7 +7199,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7209,7 +7209,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7219,7 +7219,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7325,7 +7325,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -7335,7 +7335,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7345,7 +7345,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7355,7 +7355,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7365,7 +7365,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7471,7 +7471,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -7481,7 +7481,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7491,7 +7491,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7501,7 +7501,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7511,7 +7511,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7617,7 +7617,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -7627,7 +7627,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7637,7 +7637,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7647,7 +7647,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7657,7 +7657,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7763,7 +7763,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -7773,7 +7773,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7783,7 +7783,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7793,7 +7793,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7803,7 +7803,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7909,7 +7909,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -7919,7 +7919,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7929,7 +7929,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7939,7 +7939,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7949,7 +7949,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8055,7 +8055,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "случайная карта из колоды или стопки сброса "
+          "text": "Случайную карту "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -8065,7 +8065,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-acc-0_002",
-          "text": "Проблема "
+          "text": "«Проблема»"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8075,7 +8075,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", "
+          "text": " из колоды или сброса "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -8085,7 +8085,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Lost",
-          "text": "Изгнание"
+          "text": "изгнать"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8095,7 +8095,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Перейти "
+          "text": "."
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -18737,7 +18737,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-1_026",
-          "text": "Restart"
+          "text": "Competitive Drive "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -18893,7 +18893,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-1_091",
-          "text": "Impulse"
+          "text": "Steadiness "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -19049,7 +19049,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_108",
-          "text": "Competitive Drive"
+          "text": "Fresh Start "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -19205,7 +19205,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_113",
-          "text": "Stability"
+          "text": "Impulse "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -19361,7 +19361,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_093",
-          "text": "Angelic Smile"
+          "text": "Makeup "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -19517,7 +19517,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_094",
-          "text": "Happy Skip"
+          "text": "Romantic "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -19673,7 +19673,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-2_044",
-          "text": "Makeup"
+          "text": "Angel’s Smile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -19829,7 +19829,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-2_116",
-          "text": "Romantic"
+          "text": "Happy Skip "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -41013,7 +41013,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -41079,7 +41079,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -41145,7 +41145,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -41211,7 +41211,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -41277,7 +41277,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -41343,7 +41343,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -41409,7 +41409,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -41475,7 +41475,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -41541,7 +41541,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -51615,7 +51615,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -51651,7 +51651,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -51687,7 +51687,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -51723,7 +51723,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -51759,7 +51759,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -51795,7 +51795,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -51831,7 +51831,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -51867,7 +51867,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -51903,7 +51903,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -80923,7 +80923,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -80959,7 +80959,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -80995,7 +80995,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -81031,7 +81031,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -81067,7 +81067,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -81103,7 +81103,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -81139,7 +81139,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -81175,7 +81175,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -81211,7 +81211,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ActiveSkillCard",
-          "text": "Карта активного навыка"
+          "text": "Карта активного навыка "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -82271,7 +82271,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_TroubleSkillCard",
-          "text": "Карта Проблем"
+          "text": "Карта Проблем "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -82347,7 +82347,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_TroubleSkillCard",
-          "text": "Карта Проблем"
+          "text": "Карта Проблем "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -82423,7 +82423,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_TroubleSkillCard",
-          "text": "Карта Проблем"
+          "text": "Карта Проблем "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",

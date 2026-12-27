@@ -1,4 +1,10 @@
 {
+  "rules": {
+    "primaryKeys": [
+      "id",
+      "liveAdditionalAssetType"
+    ]
+  },
   "data": [
     {
       "id": "live_additional_asset_amao-3-021_001",

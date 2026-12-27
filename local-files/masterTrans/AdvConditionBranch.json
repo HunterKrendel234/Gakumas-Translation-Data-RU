@@ -1,4 +1,10 @@
 {
+  "rules": {
+    "primaryKeys": [
+      "id",
+      "conditionSetId"
+    ]
+  },
   "data": [
     {
       "id": "kllj_reversi",

@@ -1,4 +1,9 @@
 {
+  "rules": {
+    "primaryKeys": [
+      "mediaMovieType"
+    ]
+  },
   "data": [
     {
       "mediaMovieType": "MediaMovieType_Movie",
