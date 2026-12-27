@@ -28204,7 +28204,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": "Если выносливость 0%, "
+          "text": "Если выносливость равна 0%:"
         }
       ]
     },
@@ -28339,7 +28339,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": "Если выносливость 100%, "
+          "text": "Если выносливость равна 100%:"
         }
       ]
     },
@@ -51265,7 +51265,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": "Если в Исключенных есть <nobr>11 или более</nobr> Карт Навыка, "
+          "text": "Если в изгнании <nobr>от 11</nobr> карт навыков:"
         }
       ],
       "playProduceDescriptions": [
@@ -51293,7 +51293,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": "Если в Исключенных есть <nobr>11 или более</nobr> Карт Навыка, "
+          "text": "Если в изгнании <nobr>от 11</nobr> карт навыков:"
         }
       ]
     },
@@ -55900,7 +55900,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": "Если выносливость 100%, "
+          "text": "Если выносливость равна 100%:"
         }
       ],
       "playProduceDescriptions": [
@@ -55928,7 +55928,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": "Если выносливость 100%, "
+          "text": "Если выносливость равна 100%:"
         }
       ]
     },
