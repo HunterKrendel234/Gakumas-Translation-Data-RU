@@ -2808,7 +2808,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ],
       "playProduceDescriptions": [
@@ -2834,7 +2834,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на второй стадии "
+          "text": "Можно использовать на второй стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -2860,7 +2860,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ]
     },
@@ -2913,7 +2913,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -2939,7 +2939,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -2965,7 +2965,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -3018,7 +3018,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -3044,7 +3044,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -3070,7 +3070,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -3099,7 +3099,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После использования эффективной Карты Навыка: "
+          "text": "После использования эффективной Карты Навыка: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3297,7 +3297,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После использования эффективной Карты Навыка: "
+          "text": "После использования эффективной Карты Навыка: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5292,7 +5292,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После использования эффективной Карты Навыка: "
+          "text": "После использования эффективной Карты Навыка: "
         }
       ],
       "playProduceDescriptions": [
@@ -6135,7 +6135,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После использования эффективной Карты Навыка: "
+          "text": "После использования эффективной Карты Навыка: "
         }
       ],
       "playProduceDescriptions": [
@@ -13824,7 +13824,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -13850,7 +13850,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>2 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>2 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -13876,7 +13876,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ]
     },
@@ -13929,7 +13929,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ],
       "playProduceDescriptions": [
@@ -13955,7 +13955,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на второй стадии "
+          "text": "Можно использовать на второй стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -13981,7 +13981,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ]
     },
@@ -14034,7 +14034,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ],
       "playProduceDescriptions": [
@@ -14060,7 +14060,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на второй стадии "
+          "text": "Можно использовать на второй стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -14086,7 +14086,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ]
     },
@@ -14139,7 +14139,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -14165,7 +14165,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -14191,7 +14191,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -14892,7 +14892,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После использования эффективной Карты Навыка: "
+          "text": "После использования эффективной Карты Навыка: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -14997,7 +14997,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После использования эффективной Карты Навыка: "
+          "text": "После использования эффективной Карты Навыка: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -16221,7 +16221,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -16247,7 +16247,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>3 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>3 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -16273,7 +16273,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ]
     },
@@ -16326,7 +16326,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>4 или более</nobr>, "
+          "text": "если количество раз стало <nobr>4 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -16352,7 +16352,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>4 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>4 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -16378,7 +16378,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>4 или более</nobr>, "
+          "text": "если количество раз стало <nobr>4 или более</nobr>, "
         }
       ]
     },
@@ -16419,7 +16419,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -16445,7 +16445,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -16471,7 +16471,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -16524,7 +16524,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ],
       "playProduceDescriptions": [
@@ -16550,7 +16550,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на второй стадии "
+          "text": "Можно использовать на второй стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -16576,7 +16576,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ]
     },
@@ -16605,7 +16605,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При использовании эффективной Карты Навыка: "
+          "text": "При использовании эффективной Карты Навыка: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -16629,7 +16629,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ],
       "playProduceDescriptions": [
@@ -16655,7 +16655,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на второй стадии "
+          "text": "Можно использовать на второй стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -16681,7 +16681,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ]
     },
@@ -17085,7 +17085,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При использовании Карты Навыка с этим эффектом, "
+          "text": "При использовании Карты Навыка с этим эффектом, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -17472,7 +17472,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При использовании эффективной Карты Навыка: "
+          "text": "При использовании эффективной Карты Навыка: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -19143,7 +19143,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При использовании эффективной Карты Навыка: "
+          "text": "При использовании эффективной Карты Навыка: "
         }
       ],
       "playProduceDescriptions": [
@@ -19371,7 +19371,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При использовании эффективной Карты Навыка: "
+          "text": "При использовании эффективной Карты Навыка: "
         }
       ],
       "playProduceDescriptions": [
@@ -21222,7 +21222,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -21248,7 +21248,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -21274,7 +21274,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -21327,7 +21327,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -21353,7 +21353,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -21379,7 +21379,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -22170,7 +22170,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " при использовании Карты Навыка с эффектом, если выносливость <nobr>50% или меньше</nobr>, "
+          "text": "при использовании Карты Навыка с эффектом, если выносливость <nobr>50% или меньше</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -23727,7 +23727,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -23753,7 +23753,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -23779,7 +23779,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -23820,7 +23820,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 1: "
+          "text": "На этапе 1: "
         }
       ],
       "playProduceDescriptions": [
@@ -23846,7 +23846,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на первой стадии "
+          "text": "Можно использовать на первой стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -23872,7 +23872,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 1: "
+          "text": "На этапе 1: "
         }
       ]
     },
@@ -23913,7 +23913,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ],
       "playProduceDescriptions": [
@@ -23939,7 +23939,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на второй стадии "
+          "text": "Можно использовать на второй стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -23965,7 +23965,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ]
     },
@@ -25203,7 +25203,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ],
       "playProduceDescriptions": [
@@ -25241,7 +25241,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать в этом состоянии "
+          "text": "можно использовать в этом состоянии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -25279,7 +25279,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ]
     },
@@ -25320,7 +25320,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ],
       "playProduceDescriptions": [
@@ -25358,7 +25358,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать в этом состоянии "
+          "text": "можно использовать в этом состоянии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -25396,7 +25396,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ]
     },
@@ -26856,7 +26856,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ],
       "playProduceDescriptions": [
@@ -26882,7 +26882,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на второй стадии "
+          "text": "Можно использовать на второй стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -26908,7 +26908,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ]
     },
@@ -26949,7 +26949,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 1: "
+          "text": "На этапе 1: "
         }
       ],
       "playProduceDescriptions": [
@@ -26975,7 +26975,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на первой стадии "
+          "text": "Можно использовать на первой стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -27001,7 +27001,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 1: "
+          "text": "На этапе 1: "
         }
       ]
     },
@@ -28665,7 +28665,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После 3-кратного использования эффективной Карты Навыка: "
+          "text": "После 3-кратного использования эффективной Карты Навыка: "
         }
       ],
       "playProduceDescriptions": [
@@ -28782,7 +28782,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После 3-кратного использования эффективной Карты Навыка: "
+          "text": "После 3-кратного использования эффективной Карты Навыка: "
         }
       ],
       "playProduceDescriptions": [
@@ -29028,7 +29028,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После 4-кратного использования эффективной Карты Навыка: "
+          "text": "После 4-кратного использования эффективной Карты Навыка: "
         }
       ],
       "playProduceDescriptions": [
@@ -33027,7 +33027,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При переходе в состояние: "
+          "text": "При переходе в состояние: "
         }
       ],
       "playProduceDescriptions": [
@@ -33108,7 +33108,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " на 2-й фазе, "
+          "text": "на 2-й фазе, "
         }
       ],
       "playProduceDescriptions": [
@@ -33189,7 +33189,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При переходе в состояние: "
+          "text": "При переходе в состояние: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -33318,7 +33318,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При переходе в состояние: это "
+          "text": "При переходе в состояние: это "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -33543,7 +33543,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При переходе в состояние: "
+          "text": "При переходе в состояние: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -33684,7 +33684,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При переходе в состояние: "
+          "text": "При переходе в состояние: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -34056,7 +34056,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " После снятия, "
+          "text": "После снятия, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -34872,7 +34872,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>1 или более</nobr>, "
+          "text": "если количество раз стало <nobr>1 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -34898,7 +34898,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>1 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>1 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -34924,7 +34924,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>1 или более</nobr>, "
+          "text": "если количество раз стало <nobr>1 или более</nobr>, "
         }
       ]
     },
@@ -35349,7 +35349,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " При переходе в состояние: "
+          "text": "При переходе в состояние: "
         }
       ],
       "playProduceDescriptions": [
@@ -37865,7 +37865,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -37891,7 +37891,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>2 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>2 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -37917,7 +37917,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ]
     },
@@ -37958,7 +37958,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -37984,7 +37984,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>3 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>3 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -38010,7 +38010,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ]
     },
@@ -38063,7 +38063,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -38089,7 +38089,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>3 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>3 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -38115,7 +38115,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ]
     },
@@ -38156,7 +38156,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>4 или более</nobr>, "
+          "text": "если количество раз стало <nobr>4 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -38182,7 +38182,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>4 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>4 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -38208,7 +38208,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>4 или более</nobr>, "
+          "text": "если количество раз стало <nobr>4 или более</nobr>, "
         }
       ]
     },
@@ -38249,7 +38249,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -38275,7 +38275,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -38301,7 +38301,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -38342,7 +38342,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ],
       "playProduceDescriptions": [
@@ -38368,7 +38368,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на второй стадии "
+          "text": "Можно использовать на второй стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -38394,7 +38394,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ]
     },
@@ -41369,7 +41369,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ],
       "playProduceDescriptions": [
@@ -41407,7 +41407,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать в этом состоянии "
+          "text": "можно использовать в этом состоянии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -41445,7 +41445,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ]
     },
@@ -41813,7 +41813,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ],
       "playProduceDescriptions": [
@@ -41851,7 +41851,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать в этом состоянии "
+          "text": "можно использовать в этом состоянии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -41889,7 +41889,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ]
     },
@@ -42932,7 +42932,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -42958,7 +42958,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>2 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>2 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -42984,7 +42984,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ]
     },
@@ -43025,7 +43025,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -43051,7 +43051,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>3 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>3 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -43077,7 +43077,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ]
     },
@@ -43118,7 +43118,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>4 или более</nobr>, "
+          "text": "если количество раз стало <nobr>4 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -43144,7 +43144,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>4 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>4 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -43170,7 +43170,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>4 или более</nobr>, "
+          "text": "если количество раз стало <nobr>4 или более</nobr>, "
         }
       ]
     },
@@ -43223,7 +43223,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>4 или более</nobr>, "
+          "text": "если количество раз стало <nobr>4 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -43249,7 +43249,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>4 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>4 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -43275,7 +43275,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>4 или более</nobr>, "
+          "text": "если количество раз стало <nobr>4 или более</nobr>, "
         }
       ]
     },
@@ -43316,7 +43316,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -43342,7 +43342,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -43368,7 +43368,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -43421,7 +43421,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -43447,7 +43447,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -43473,7 +43473,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -46208,7 +46208,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -46234,7 +46234,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>2 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>2 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -46260,7 +46260,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ]
     },
@@ -46673,7 +46673,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " после увеличения, "
+          "text": "после увеличения, "
         }
       ],
       "playProduceDescriptions": [
@@ -47993,7 +47993,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -48019,7 +48019,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -48045,7 +48045,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -51853,7 +51853,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -51879,7 +51879,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>2 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>2 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -51905,7 +51905,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ]
     },
@@ -51934,7 +51934,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -51960,7 +51960,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>3 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>3 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -51986,7 +51986,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>3 или более</nobr>, "
+          "text": "если количество раз стало <nobr>3 или более</nobr>, "
         }
       ]
     },
@@ -52015,7 +52015,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -52041,7 +52041,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -52067,7 +52067,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -52096,7 +52096,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ],
       "playProduceDescriptions": [
@@ -52122,7 +52122,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать на второй стадии "
+          "text": "Можно использовать на второй стадии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -52148,7 +52148,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " На этапе 2: "
+          "text": "На этапе 2: "
         }
       ]
     },
@@ -54340,7 +54340,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ],
       "playProduceDescriptions": [
@@ -54378,7 +54378,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать в этом состоянии "
+          "text": "можно использовать в этом состоянии "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -54416,7 +54416,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " В этом состоянии: "
+          "text": "В этом состоянии: "
         }
       ]
     },
@@ -55174,7 +55174,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>1 или более</nobr>, "
+          "text": "если количество раз стало <nobr>1 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -55200,7 +55200,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>1 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>1 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -55226,7 +55226,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>1 или более</nobr>, "
+          "text": "если количество раз стало <nobr>1 или более</nobr>, "
         }
       ]
     },
@@ -55255,7 +55255,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ],
       "playProduceDescriptions": [
@@ -55281,7 +55281,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " можно использовать после <nobr>2 или более</nobr> активаций "
+          "text": "можно использовать после <nobr>2 или более</nobr> активаций "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -55307,7 +55307,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " если количество раз стало <nobr>2 или более</nobr>, "
+          "text": "если количество раз стало <nobr>2 или более</nobr>, "
         }
       ]
     },
@@ -55336,7 +55336,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -55362,7 +55362,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -55388,7 +55388,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -62968,7 +62968,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -62994,7 +62994,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -63020,7 +63020,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -63073,7 +63073,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -63099,7 +63099,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -63125,7 +63125,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -63979,7 +63979,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -64005,7 +64005,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -64031,7 +64031,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
@@ -64084,7 +64084,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ],
       "playProduceDescriptions": [
@@ -64110,7 +64110,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": " Можно использовать при выполнении условия "
+          "text": "Можно использовать при выполнении условия "
         }
       ],
       "playEffectProduceDescriptions": [
@@ -64136,7 +64136,7 @@
           "produceStepType": "ProduceStepType_Unknown",
           "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
           "targetId": "",
-          "text": ": "
+          "text": "— "
         }
       ]
     },
