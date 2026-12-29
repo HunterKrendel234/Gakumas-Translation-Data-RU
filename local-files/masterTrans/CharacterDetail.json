@@ -170,6 +170,12 @@
       "content": "Секретарское дело, математика, каллиграфия"
     },
     {
+      "characterId": "atbm",
+      "type": "CharacterDetailType_Introduction",
+      "order": 15,
+      "content": "Вице-президент студсовета Hatsuboshi Academy и второй по\nмастерству айдол академии. Гордая и строгая как к себе, так и к другим, она также заботится обо всех\nвокруг. Открыто объявила себя соперницей Сэны Дзюо, Prima Stella."
+    },
+    {
       "characterId": "fktn",
       "type": "CharacterDetailType_Grade",
       "order": 1,

@@ -1862,12 +1862,20 @@
       "name": "В честь добавления 360° Live! Используйте бесплатную гачу на 10 призывов {threshold} раз (до 100 призывов всего)"
     },
     {
+      "id": "hidden_mission-view-gasha-01120-select-pickup-001",
+      "name": "Выполните {threshold} розыгрышей в тематической гаче «Празднование TV-рекламы: ШАГ 3 с гарантированным выбором»"
+    },
+    {
       "id": "hidden_mission-view-gasha-200limit-select-pickup-001",
       "name": "Используйте «Гачу в честь трансляции Story of Re;IRIS с выбором, шанс SSR 1.5» {threshold} раз"
     },
     {
       "id": "hidden_mission-view-gasha-200limit-select-pickup-002",
       "name": "Используйте «Гачу с выбором лимитированных карт поддержки на 200 призывов, шанс SSR 1.5» {threshold} раз"
+    },
+    {
+      "id": "hidden_mission-view-gasha-200limit-select-pickup-003",
+      "name": "Выполните {threshold} розыгрышей в новогодней праздничной гаче «Удвоенный шанс на SSR! Выборочный Юнит-лимит»"
     },
     {
       "id": "limited-time-mission-001-mission_1",
@@ -7634,6 +7642,30 @@
       "name": "Завершите SP Уроки {threshold} раз(а)"
     },
     {
+      "id": "mission-story-event-032-mission_1",
+      "name": "Заходите в игру {threshold} день(дня/дней)!"
+    },
+    {
+      "id": "mission-story-event-032-mission_2",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
+      "id": "mission-story-event-032-mission_3",
+      "name": "Достигните общего балла продюсирования {threshold}"
+    },
+    {
+      "id": "mission-story-event-032-mission_4",
+      "name": "Провести консультации {threshold} раз(а) во время продюсирования"
+    },
+    {
+      "id": "mission-story-event-032-mission_5",
+      "name": "Используйте P-Напитки {threshold} раз(а)"
+    },
+    {
+      "id": "mission-story-event-032-mission_6",
+      "name": "Завершите SP Уроки {threshold} раз(а)"
+    },
+    {
       "id": "mission-tour-event-001-mission_1",
       "name": "Заходите в игру {threshold} день(дня/дней)!"
     },
@@ -8426,6 +8458,42 @@
       "name": "Завершите Продюсирование с Хиро Синосава {threshold} раз"
     },
     {
+      "id": "panel_mission-event-014-mission_1",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
+      "id": "panel_mission-event-014-mission_2",
+      "name": "Соберите деньги"
+    },
+    {
+      "id": "panel_mission-event-014-mission_3",
+      "name": "Заходите в игру {threshold} день(дня/дней)!"
+    },
+    {
+      "id": "panel_mission-event-014-mission_4",
+      "name": "Начните {threshold} работ(ы/у)"
+    },
+    {
+      "id": "panel_mission-event-014-mission_5",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
+      "id": "panel_mission-event-014-mission_6",
+      "name": "Обменяйте {threshold} раз(а) в Обменнике Денег"
+    },
+    {
+      "id": "panel_mission-event-014-mission_7",
+      "name": "Используйте Монетную Гачу {threshold} раз(а)"
+    },
+    {
+      "id": "panel_mission-event-014-mission_8",
+      "name": "Участвуйте в турнире {threshold} раз(а)"
+    },
+    {
+      "id": "panel_mission-event-014-mission_9",
+      "name": "Пройдите финальный экзамен {threshold} раз(а)"
+    },
+    {
       "id": "panel_mission-event-niv-mission_1",
       "name": "Сдайте финальный экзамен с оценкой B+ или выше {threshold} раз(а)"
     },
@@ -9036,6 +9104,30 @@
     {
       "id": "achieve-i_card-fktn-3-016-06",
       "name": "【Gamushara ni Ikou!】Повысьте уровень тренировки Котонэ Фудзиты до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-01",
+      "name": "【Garakuta Road】Пройдите Финальный экзамен во время продюсирования Котонэ Фудзиты"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-02",
+      "name": "【Garakuta Road】Повысьте уровень тренировки Котонэ Фудзиты до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-03",
+      "name": "【Garakuta Road】Получите оценку A+ или выше {threshold} раз, продюсируя Котонэ Фудзита"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-04",
+      "name": "【Garakuta Road】Повысьте уровень тренировки Котонэ Фудзиты до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-05",
+      "name": "【Garakuta Road】Повысьте уровень тренировки Котонэ Фудзиты до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-06",
+      "name": "【Garakuta Road】Повысьте уровень тренировки Котонэ Фудзиты до {threshold}"
     },
     {
       "id": "achieve-i_card-fktn-3-019-01",
@@ -10116,6 +10208,30 @@
     {
       "id": "achieve-i_card-hume-3-018-06",
       "name": "【GO MY WAY!!】Достигните тренировочного этапа {threshold} для Умэ Ханами"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-01",
+      "name": "【Garakuta Road】Пройдите Финальный экзамен во время продюсирования Умэ Ханами"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-02",
+      "name": "【Garakuta Road】Повысьте уровень тренировки Умэ Ханами до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-03",
+      "name": "【Garakuta Road】Получите оценку A+ или выше {threshold} раз, продюсируя Умэ Ханами"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-04",
+      "name": "【Garakuta Road】Повысьте уровень тренировки Умэ Ханами до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-05",
+      "name": "【Garakuta Road】Повысьте уровень тренировки Умэ Ханами до {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-06",
+      "name": "【Garakuta Road】Повысьте уровень тренировки Умэ Ханами до {threshold}"
     },
     {
       "id": "achieve-i_card-hume-3-022-01",

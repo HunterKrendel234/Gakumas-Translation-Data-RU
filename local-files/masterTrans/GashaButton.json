@@ -79,6 +79,24 @@
       "bottomAppealText": "Еще {0}"
     },
     {
+      "id": "gasha_button_01120-select-pickup-001",
+      "order": 1,
+      "name": "Платная гача на 10 попыток",
+      "description": "Платная гача на 10 попыток",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": "Еще {0}"
+    },
+    {
+      "id": "gasha_button_01120-ssr-50-001",
+      "order": 1,
+      "name": "Один призыв",
+      "description": "1 платный призыв",
+      "appealText": "Только один раз",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_button_animate-ssr-00630",
       "order": 1,
       "name": "Платная гача на 10 попыток",
@@ -655,6 +673,15 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha_button-01120-wednesday-001-ticket-01",
+      "order": 1,
+      "name": "Использовать билет",
+      "description": "Использовать билет",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_button-640-fes",
       "order": 1,
       "name": "Гача на 5 попыток",
@@ -674,6 +701,15 @@
     },
     {
       "id": "gasha_button-continuous-002",
+      "order": 2,
+      "name": "Использовать предметы",
+      "description": "Гача без ограничений",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha_button-continuous-003",
       "order": 2,
       "name": "Использовать предметы",
       "description": "Гача без ограничений",
@@ -1078,6 +1114,15 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha_ticket_ssr_button-13",
+      "order": 1,
+      "name": "Использовать билет гарантированного SSR-призыва на Новый год",
+      "description": "1 гарантированный SSR-призыв",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_ticket_ssr_button-5",
       "order": 1,
       "name": "Билет на гачу с гарантированным SSR в честь 1.5-й годовщины",
@@ -1123,10 +1168,28 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha-ticket-ssr-idol-livetour_button-01",
+      "order": 1,
+      "name": "Использовать билет ограниченного SSR-призыва Айдола (Продюсирование) Live Tour",
+      "description": "1 гарантированный SSR-призыв Айдола ограниченного Live Tour",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha-ticket-ssr-idol-seasons_button-01",
       "order": 1,
       "name": "Использовать билет на гачу с гарантированным сезонным SSR P-Айдолом",
       "description": "Одиночная попытка с гарантированным сезонным SSR Айдолом",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha-ticket-ssr-support-livetour_button-01",
+      "order": 1,
+      "name": "Использовать билет ограниченного SSR-призыва Карты Поддержки Live Tour",
+      "description": "1 гарантированный SSR-призыв Карты Поддержки ограниченного Live Tour",
       "appealText": "",
       "highAppealText": "",
       "bottomAppealText": ""

@@ -18,6 +18,12 @@
       "acquisitionRouteDescription": ""
     },
     {
+      "id": "item_gacha-coin-continuous-003",
+      "name": "Монета безлимитной гачи в честь ТВ-рекламы",
+      "description": "Монета, используемая в безлимитной гаче в честь трансляции ТВ-рекламы",
+      "acquisitionRouteDescription": "Бонус за вход в честь ТВ-рекламы, гача за монеты в честь ТВ-рекламы и др."
+    },
+    {
       "id": "item-coin-box-gasha-event-001",
       "name": "Азасси",
       "description": "Предмет, используемый в гаче события",
@@ -450,6 +456,12 @@
       "acquisitionRouteDescription": "Продюсирование и др."
     },
     {
+      "id": "item-gacha-coin-tvcm-001",
+      "name": "Монета в честь ТВ-рекламы",
+      "description": "Предмет, используемый в гаче за монеты в честь ТВ-рекламы",
+      "acquisitionRouteDescription": "Продюсирование и др."
+    },
+    {
       "id": "item-gacha-selection-ticket-007-stepup-skin",
       "name": "Ваучер, который можно обменять на гарантированный билет гачи для SSR-айдола (продюсерский) со скином карты навыка",
       "description": "Ваучер, который можно обменять в Бирже билетов на гарантированный билет гачи для продюсерского айдола со скином карты навыка",
@@ -490,6 +502,12 @@
       "name": "Билет обмена в честь трансляции истории Re;IRIS",
       "description": "Соберите 20 штук для обмена на айдолов (продюсирование) или карты поддержки в магазине обмена предметов",
       "acquisitionRouteDescription": "Гача выбора с повышенным в 1,5 раза шансом на SSR в честь трансляции истории Re;IRIS"
+    },
+    {
+      "id": "item-gasha_200limit-exchange-03",
+      "name": "Обменный билет в честь Нового года",
+      "description": "Соберите 20 штук для обмена на айдолов (продюсирование) или карты поддержки в магазине обмена предметов",
+      "acquisitionRouteDescription": "Новогодний праздник! Шанс SSR 1.5×! Гача с выбором персонажей ограниченного Юнита"
     },
     {
       "id": "item-gasha-ticket-ssr-fix-seasons-2511-001",
@@ -612,6 +630,12 @@
       "acquisitionRouteDescription": ""
     },
     {
+      "id": "item-gashaticket-new-wednesday-26-1230-1",
+      "name": "Билет на среду в Gakumas-гаче",
+      "description": "Билет для использования в среду в Gakumas-гаче",
+      "acquisitionRouteDescription": ""
+    },
+    {
       "id": "item-gashaticket-ssr-fix_1",
       "name": "Билет на фиксированную SSR-гачу",
       "description": "Билет для использования в гаче с гарантированным SSR",
@@ -627,6 +651,12 @@
       "id": "item-gashaticket-ssr-fix_10-hoten",
       "name": "Билет на SSR-гачу (10 попыток)",
       "description": "Билет для использования в течение 48 часов в гаче «Гарантированный SSR за 10 попыток в честь 1-летия»",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-ssr-fix_13",
+      "name": "Билет на новогоднюю гачу с гарантированным SSR",
+      "description": "Билет для новогодней гачи с гарантированным SSR",
       "acquisitionRouteDescription": ""
     },
     {
@@ -678,6 +708,12 @@
       "acquisitionRouteDescription": ""
     },
     {
+      "id": "item-gashaticket-ssr-idol-livetour-fix_1",
+      "name": "Билет на гачу с гарантированным SSR-айдолом для Продюсирования (ограниченная серия Live Tour)",
+      "description": "Билет для гачи с гарантированным SSR-айдолом для Продюсирования (ограниченная серия Live Tour)",
+      "acquisitionRouteDescription": ""
+    },
+    {
       "id": "item-gashaticket-ssr-idol-season-fix_4",
       "name": "Гача-билет на гарантированного сезонного P-айдола SSR",
       "description": "Билет для использования в гаче с гарантированным сезонным P-айдолом SSR",
@@ -693,6 +729,12 @@
       "id": "item-gashaticket-ssr-support-fix-nia-1",
       "name": "Гача-билет на гарантированную Карту Поддержки SSR в рамках испытания N.I.A",
       "description": "Билет для использования в гаче с гарантированной Картой Поддержки SSR в рамках испытания N.I.A",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-ssr-support-livetour-fix_1",
+      "name": "Билет на гачу с гарантированной SSR-Картой Поддержки (ограниченная серия Live Tour)",
+      "description": "Билет для гачи с гарантированной SSR-Картой Поддержки (ограниченная серия Live Tour)",
       "acquisitionRouteDescription": ""
     },
     {
@@ -1140,6 +1182,12 @@
       "acquisitionRouteDescription": "Продюсирование и др."
     },
     {
+      "id": "item-medal-story-event-032",
+      "name": "Лотерейный билет с приглашением",
+      "description": "Предмет, который можно обменять на различные награды в магазине события",
+      "acquisitionRouteDescription": "Продюсирование и др."
+    },
+    {
       "id": "item-medal-tour-event-001",
       "name": "Медаль тура по Осаке",
       "description": "Предмет, который можно обменять на различные награды в магазине события",
@@ -1376,6 +1424,12 @@
     {
       "id": "item-piece-idol_fktn-3-016",
       "name": "Фрагмент [Gamushara ni Ikou!] Котонэ Фудзиты",
+      "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
+      "acquisitionRouteDescription": "Гача и др."
+    },
+    {
+      "id": "item-piece-idol_fktn-3-018",
+      "name": "Фрагмент [Garakuta Road] Котонэ Фудзита",
       "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
       "acquisitionRouteDescription": "Гача и др."
     },
@@ -1712,6 +1766,12 @@
     {
       "id": "item-piece-idol_hume-3-018",
       "name": "Фрагмент [GO MY WAY!!] Умэ Ханами",
+      "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
+      "acquisitionRouteDescription": "Гача и др."
+    },
+    {
+      "id": "item-piece-idol_hume-3-020",
+      "name": "Фрагмент [Garakuta Road] Умэ Ханами",
       "description": "Предмет для пробуждения и разблокировки айдолов при продюсировании",
       "acquisitionRouteDescription": "Гача и др."
     },
