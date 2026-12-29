@@ -426,6 +426,16 @@
       "description": "【Gamushara ni Ikou!】Получено на 4-м этапе цветения таланта Котонэ Фудзиты"
     },
     {
+      "id": "costume_head_fktn-cstm-0136",
+      "name": "Garakuta Road",
+      "description": "【Garakuta Road】Получить Котонэ Фудзита"
+    },
+    {
+      "id": "costume_head_fktn-cstm-0137",
+      "name": "Garakuta Road",
+      "description": "【Garakuta Road】Получить, достигнув 4-го этапа потенциала (Potential Bloom) для Котонэ Фудзита"
+    },
+    {
       "id": "costume_head_fktn-cstm-0138",
       "name": "GO MY WAY!!",
       "description": "【GO MY WAY!!】Получите Котонэ Фудзиту"
@@ -774,6 +784,11 @@
       "id": "costume_head_hmsz-hair-0038",
       "name": "Маскировочные очки",
       "description": "Премиум-абонемент за сентябрь 2026 г."
+    },
+    {
+      "id": "costume_head_hmsz-hair-0039",
+      "name": "Игривый бант",
+      "description": "Можно получить в Премиум Mission Pass за январь 2027 г."
     },
     {
       "id": "costume_head_hmsz-schl-0000",
@@ -1219,6 +1234,16 @@
       "id": "costume_head_hume-cstm-0127",
       "name": "ENDLESS DANCE",
       "description": "【ENDLESS DANCE】Получено на 4-м этапе цветения таланта для Умэ Ханами"
+    },
+    {
+      "id": "costume_head_hume-cstm-0136",
+      "name": "Garakuta Road",
+      "description": "【Garakuta Road】Получить Умэ Ханами"
+    },
+    {
+      "id": "costume_head_hume-cstm-0137",
+      "name": "Garakuta Road",
+      "description": "【Garakuta Road】Получить, достигнув 4-го этапа потенциала (Potential Bloom) для Умэ Ханами"
     },
     {
       "id": "costume_head_hume-cstm-0138",
@@ -1806,6 +1831,11 @@
       "description": "Премиум-абонемент за сентябрь 2026 г."
     },
     {
+      "id": "costume_head_kllj-hair-0039",
+      "name": "Игривый бант",
+      "description": "Можно получить в Премиум Mission Pass за январь 2027 г."
+    },
+    {
       "id": "costume_head_kllj-schl-0000",
       "name": "Повседневная прическа",
       "description": "Доступно с самого начала"
@@ -2124,6 +2154,11 @@
       "id": "costume_head_ssmk-hair-0038",
       "name": "Маскировочные очки",
       "description": "Премиум-абонемент за сентябрь 2026 г."
+    },
+    {
+      "id": "costume_head_ssmk-hair-0039",
+      "name": "Игривый бант",
+      "description": "Можно получить в Премиум Mission Pass за январь 2027 г."
     },
     {
       "id": "costume_head_ssmk-schl-0000",
